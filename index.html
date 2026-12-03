@@ -71,26 +71,17 @@ try {
       <div class="portrait-ring">
         <img alt="Mahin Muntasim in formal attire" height="759" src="assets/mahin-muntasim-formal.webp" width="600" fetchpriority="high">
       </div>
-      <figcaption class="mono flow-legend"><span>Potential flow past a cylinder</span><span class="legend-bar" aria-hidden="true"></span><span class="legend-scale"><i>|u|/U</i> 0 → 2</span></figcaption>
     </figure>
   </div>
-  <div class="shell">
+  <div class="shell hero-bottom-shell">
     <ul aria-label="Career highlights" class="hero-highlights">
       <li><a class="hero-stat hero-stat-featured" href="#publications"><strong data-highlight="publications">3</strong><span>Peer-reviewed Q1 publications</span></a></li>
       <li><a class="hero-stat" href="#pcm-melting-paper"><strong data-highlight="first-author">1</strong><span>First-author paper</span></a></li>
       <li><a class="hero-stat" href="#under-review"><strong data-highlight="under-review">2</strong><span>Manuscripts under review</span></a></li>
       <li><a class="hero-stat" href="#experience"><strong data-highlight="attachments">2</strong><span>Industrial attachments</span></a></li>
-      <li><a class="hero-stat" href="#projects"><strong data-highlight="projects">4</strong><span>Engineering projects</span></a></li>
+      <li><a class="hero-stat" href="#projects"><strong data-highlight="projects">2</strong><span>Engineering projects</span></a></li>
     </ul>
-  </div>
-</section>
-
-<!-- ============ KEY RESULTS ============ -->
-<section class="results-strip" aria-label="Key research results">
-  <div class="shell results-grid">
-    <a class="result reveal" href="#pcm-melting-paper"><span class="result-value"><span data-count="78.91" data-decimals="2">78.91</span>%</span><span class="result-label">shorter PCM melting time with angled Y-fins</span></a>
-    <a class="result reveal" href="#pcm-cycle-paper"><span class="result-value"><span data-count="38.04" data-decimals="2">38.04</span>%</span><span class="result-label">faster charging–discharging cycle with X-tip fins</span></a>
-    <a class="result reveal" href="#coronary-flow-paper"><span class="result-value">R² <span data-count="0.9994" data-decimals="4">0.9994</span></span><span class="result-label">best XGBoost accuracy predicting coronary hemodynamics</span></a>
+    <div class="flow-legend-badge mono" aria-hidden="true"><span>Background: potential flow</span><span class="legend-bar"></span><span><i>|u|/U</i> 0 → 2</span></div>
   </div>
 </section>
 
@@ -180,7 +171,7 @@ try {
           <div class="paper-body">
             <div class="paper-meta">
               <span class="journal">Simulation Modelling Practice and Theory</span>
-              <a class="chip chip-q1" href="https://library.wur.nl/WebQuery/utbrowser/3507" title="Q1 · Scopus CiteScore 2024, reported by WUR Library · Modeling and Simulation" target="_blank" rel="noopener noreferrer">Q1</a>
+              <a class="chip chip-q1" href="https://www.scimagojr.com/journalsearch.php?q=12189&amp;tip=sid" title="Q1 · SCImago 2024 · Modeling and Simulation" target="_blank" rel="noopener noreferrer">Q1</a>
               <span class="chip">Co-author</span>
               <span class="paper-year mono">2026 · Vol. 153 · 103346</span>
             </div>
@@ -257,12 +248,10 @@ try {
       <div class="project-grid">
 
         <article class="project-card reveal">
-          <figure class="project-media">
-            <video class="project-video" muted loop playsinline preload="none" poster="assets/media/radial-engine-loop-poster.webp" aria-label="SolidWorks motion study of the six-cylinder radial engine" data-autoplay>
-              <source src="assets/media/radial-engine-loop.mp4" type="video/mp4">
-            </video>
-            <figcaption class="media-tag mono">SolidWorks motion study</figcaption>
-          </figure>
+          <button type="button" class="project-media project-media-cad" data-open-gallery aria-label="Open SolidWorks render gallery for Six-Cylinder Radial Engine and Aircraft Assembly">
+            <img src="assets/media/radial-engine-render.webp" width="720" height="654" alt="SolidWorks render of the six-cylinder radial engine subassembly" decoding="async">
+            <span class="media-tag mono">SolidWorks CAD render · 4 views</span>
+          </button>
           <div class="project-body">
             <p class="eyebrow mono">ME-260 · Team project</p>
             <h3 id="radial-engine-project">Six-Cylinder Radial Engine and Aircraft Assembly</h3>
@@ -289,12 +278,11 @@ try {
         </article>
 
         <article class="project-card reveal">
-          <figure class="project-media project-media-portrait">
-            <video class="project-video" muted loop playsinline preload="none" poster="assets/media/coolant-flow-demo-poster.webp" aria-label="Bench demonstration of the coolant flow monitor" data-autoplay>
-              <source src="assets/media/coolant-flow-demo.mp4" type="video/mp4">
-            </video>
-            <figcaption class="media-tag mono">Bench demo</figcaption>
-          </figure>
+          <button type="button" class="project-media project-media-split" data-open-gallery aria-label="Open circuit schematic and test bench gallery for Arduino-Based Coolant Flow Monitoring">
+            <img class="split-setup" src="assets/coolant-flow-setup.webp" width="1100" height="619" alt="Physical test bench setup with pump, tubing, Hall-effect sensor, Arduino, and OLED display" decoding="async">
+            <img class="split-circuit" src="assets/coolant-flow-circuit.jpg" width="878" height="694" alt="Arduino Nano coolant-flow circuit schematic" decoding="async">
+            <span class="media-tag mono">Hardware setup &amp; circuit · 2 views</span>
+          </button>
           <div class="project-body">
             <p class="eyebrow mono">Control systems · Team project</p>
             <h3 id="coolant-flow-project">Arduino-Based Coolant Flow Monitoring</h3>
@@ -313,99 +301,9 @@ try {
               <button type="button" hidden class="project-action gallery-trigger" data-gallery aria-haspopup="dialog">Circuit &amp; setup</button>
               <details class="gallery-fallback"><summary>Circuit &amp; setup</summary><div class="training-photos"><div class="training-grid">
                 <figure><a class="training-photo" href="assets/coolant-flow-circuit.jpg"><img src="assets/coolant-flow-circuit.jpg" width="878" height="694" alt="Coolant-flow circuit schematic showing the Arduino Nano, Hall-effect sensor, display, LED, and buzzer" loading="lazy" decoding="async"></a><figcaption><strong>Circuit schematic</strong><span class="photo-context">Arduino Nano, Hall-effect sensor, OLED display, LED and buzzer.</span></figcaption></figure>
-                <figure><a class="training-photo" href="assets/coolant-flow-setup.webp"><img src="assets/coolant-flow-setup.webp" alt="Bench test setup of the coolant flow monitor" loading="lazy" decoding="async"></a><figcaption><strong>Bench setup</strong><span class="photo-context">Pump, flow sensor and measurement arrangement used for calibration.</span></figcaption></figure>
+                <figure><a class="training-photo" href="assets/coolant-flow-setup.webp"><img src="assets/coolant-flow-setup.webp" width="1100" height="619" alt="Bench test setup of the coolant flow monitor" loading="lazy" decoding="async"></a><figcaption><strong>Bench setup</strong><span class="photo-context">Pump, flow sensor and measurement arrangement used for calibration.</span></figcaption></figure>
               </div></div></details>
             </div>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <figure class="project-media">
-            <a href="assets/media/bluetooth-car.webp" data-zoom="" aria-label="Enlarge Bluetooth car photo"><img src="assets/media/bluetooth-car.webp" alt="Arduino Uno, motor driver and Bluetooth module wired on a two-wheel robot chassis" width="720" height="960" loading="lazy" decoding="async"></a>
-            <figcaption class="media-tag mono">Prototype</figcaption>
-          </figure>
-          <div class="project-body">
-            <p class="eyebrow mono">Embedded systems · Personal build</p>
-            <h3 id="bluetooth-car-project">Bluetooth-Controlled Robot Car</h3>
-            <p>A two-wheel robot car driven from an Android phone. The Arduino reads single-character commands over a Bluetooth serial link and switches an H-bridge motor driver to move forward, back, left, right or stop.</p>
-            <dl class="project-stats">
-              <div><dt>Controller</dt><dd>Arduino Uno</dd></div>
-              <div><dt>Link</dt><dd>Bluetooth serial</dd></div>
-              <div><dt>Commands</dt><dd>F · B · L · R · S</dd></div>
-            </dl>
-            <ul aria-label="Tools and skills" class="skill-tags"><li>Arduino (C/C++)</li><li>Motor driver</li><li>Serial communication</li></ul>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <figure class="project-media project-media-blueprint">
-            <svg class="cad-blueprint" viewBox="0 0 480 300" role="img" aria-label="Blueprint schematic of the pedal-driven multi-purpose machining tool showing seat, pedal crank, belt pulley, bevel gear train, saw, drill, and grinding heads">
-              <defs>
-                <pattern id="cad-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-                  <path d="M 24 0 L 0 0 0 24" fill="none" stroke="currentColor" stroke-opacity="0.1" stroke-width="0.8"/>
-                </pattern>
-              </defs>
-              <rect width="480" height="300" fill="url(#cad-grid)"/>
-              <!-- Base frame & feet -->
-              <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="48" y1="254" x2="432" y2="254" stroke-opacity="0.35" stroke-dasharray="6 4" stroke-width="1"/>
-                <path d="M74 252 L92 178 L216 178 L236 252 M216 178 L368 178 L392 252" stroke-width="2.5"/>
-                <rect x="64" y="248" width="22" height="6" rx="2" fill="currentColor" fill-opacity="0.25"/>
-                <rect x="225" y="248" width="22" height="6" rx="2" fill="currentColor" fill-opacity="0.25"/>
-                <rect x="380" y="248" width="22" height="6" rx="2" fill="currentColor" fill-opacity="0.25"/>
-                <!-- Seat post & seat -->
-                <path d="M116 178 L104 114" stroke-width="3"/>
-                <path d="M84 110 Q105 103 128 110 L124 118 L86 118 Z" fill="currentColor" fill-opacity="0.16" stroke-width="1.8"/>
-                <!-- Pedal crank & primary pulley -->
-                <circle cx="176" cy="202" r="24" stroke-width="1.8" stroke-dasharray="4 3"/>
-                <circle cx="176" cy="202" r="5" fill="currentColor"/>
-                <path d="M176 202 L198 228 M190 228 L208 228" stroke-width="2.4"/>
-                <path d="M176 202 L154 176 M146 176 L162 176" stroke-width="2.4"/>
-                <!-- Belt to main drive shaft -->
-                <line x1="176" y1="178" x2="294" y2="152" stroke-width="1.4" stroke-dasharray="5 3"/>
-                <line x1="176" y1="226" x2="294" y2="188" stroke-width="1.4" stroke-dasharray="5 3"/>
-                <!-- Main pulley & bevel gear train -->
-                <circle cx="294" cy="170" r="18" stroke-width="2"/>
-                <circle cx="294" cy="170" r="4" fill="currentColor"/>
-                <line x1="258" y1="170" x2="364" y2="170" stroke-width="2.2"/>
-                <!-- Bevel gear pair -->
-                <polygon points="326,154 338,162 338,178 326,186" fill="currentColor" fill-opacity="0.18" stroke-width="1.6"/>
-                <polygon points="338,158 346,146 362,146 350,158" fill="currentColor" fill-opacity="0.18" stroke-width="1.6"/>
-                <!-- Head 1: Grinding wheel (left-top) -->
-                <circle cx="264" cy="112" r="20" stroke-width="2" fill="currentColor" fill-opacity="0.12"/>
-                <circle cx="264" cy="112" r="6" stroke-width="1.5"/>
-                <line x1="264" y1="132" x2="264" y2="170" stroke-width="2"/>
-                <!-- Head 2: Drill bit (vertical) -->
-                <line x1="354" y1="146" x2="354" y2="96" stroke-width="2.2"/>
-                <rect x="345" y="84" width="18" height="14" rx="2" stroke-width="1.6"/>
-                <path d="M354 84 L354 52 L350 60 M354 52 L358 60" stroke-width="1.8"/>
-                <!-- Head 3: Circular saw (right) -->
-                <circle cx="404" cy="154" r="24" stroke-width="1.8" stroke-dasharray="4 2" fill="currentColor" fill-opacity="0.1"/>
-                <circle cx="404" cy="154" r="6" stroke-width="1.5"/>
-                <line x1="364" y1="170" x2="404" y2="154" stroke-width="2"/>
-              </g>
-              <!-- Technical callout labels -->
-              <g font-family="JetBrains Mono, monospace" font-size="10" fill="currentColor" fill-opacity="0.82">
-                <text x="72" y="92">SEAT</text>
-                <text x="148" y="248">PEDAL CRANK</text>
-                <text x="234" y="82">GRINDER</text>
-                <text x="336" y="42">DRILL</text>
-                <text x="382" y="120">SAW</text>
-                <text x="302" y="212">BEVEL GEAR</text>
-              </g>
-            </svg>
-            <figcaption class="media-tag mono">CAD blueprint schematic · 24 SolidWorks files</figcaption>
-          </figure>
-          <div class="project-body">
-            <p class="eyebrow mono">Mechanical design · CAD project</p>
-            <h3 id="versatile-machining-project">Versatile Pedal-Driven Machining Tool</h3>
-            <p>A pedal-powered multi-purpose workshop unit integrating circular saw, drill, and grinding wheel attachments through a belt-and-pulley stage and bevel-gear drive train.</p>
-            <dl class="project-stats">
-              <div><dt>CAD files</dt><dd>24</dd></div>
-              <div><dt>Tool heads</dt><dd>3</dd></div>
-              <div><dt>Drive</dt><dd>Pedal + bevel gear</dd></div>
-            </dl>
-            <ul aria-label="Tools and skills" class="skill-tags"><li>SolidWorks</li><li>Power transmission</li><li>Mechanism design</li></ul>
           </div>
         </article>
 
@@ -453,7 +351,6 @@ try {
               <figure><a class="training-photo" href="assets/industrial-experience/bitac-training-group-full.webp" aria-label="Enlarge BITAC attachment group"><img src="assets/industrial-experience/bitac-training-group-preview.webp" width="460" height="261" alt="Industrial attachment participants gathered for a group photograph" loading="lazy" decoding="async"></a><figcaption><strong>BITAC attachment group</strong><span class="photo-context">Industrial attachment participants photographed together in a BITAC training room.</span></figcaption></figure>
             </div>
           </div></details><a class="certificate-link" href="assets/certificates/bitac.pdf" target="_blank" rel="noopener noreferrer">Certificate (PDF) ↗</a></div>
-          <p class="equipment-reference">Equipment background: <a href="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bitac/2024/12/a5d208e92db245cfb6281d4823a6eb03.pdf" target="_blank" rel="noopener noreferrer">BITAC training calendar</a> · <a href="https://www.haascnc.com/machines/vertical-mills/vf-series/models/medium/vf-4.html" target="_blank" rel="noopener noreferrer">Haas VF-4</a> · <a href="https://www.mitutoyo.com/products/coordinate-measuring-machines/" target="_blank" rel="noopener noreferrer">Mitutoyo measuring machines</a></p>
         </article>
       </li>
       <li class="reveal">
@@ -484,7 +381,6 @@ try {
               <figure><a class="training-photo" href="assets/industrial-experience/energypac-factory-entrance-full.webp" aria-label="Enlarge Energypac factory entrance"><img src="assets/industrial-experience/energypac-factory-entrance-preview.webp" width="460" height="383" alt="Intern standing in front of the blue Energypac factory gate" loading="lazy" decoding="async"></a><figcaption><strong>Energypac factory entrance</strong><span class="photo-context">Factory entrance photographed during my internship at Energypac Engineering Limited.</span></figcaption></figure>
             </div>
           </div></details><a class="certificate-link" href="assets/certificates/energypac.pdf" target="_blank" rel="noopener noreferrer">Certificate (PDF) ↗</a></div>
-          <p class="equipment-reference">Manufacturer background: <a href="https://energypac.com.bd/public/images/products/product_details/Energypac%27s%20Transformers.pdf" target="_blank" rel="noopener noreferrer">Energypac transformer catalogue</a></p>
         </article>
       </li>
     </ol></div>
@@ -520,7 +416,7 @@ try {
       <article class="skill-card reveal">
         <p class="skill-index mono">D</p>
         <h3>Program embedded hardware</h3>
-        <p>I write C and Arduino code to read sensors, count pulses with interrupts, and drive motors, as in the <a href="#coolant-flow-project">coolant flow monitor</a> and <a href="#bluetooth-car-project">Bluetooth robot car</a>.</p>
+        <p>I write C and Arduino code to interface sensors, count pulses with hardware interrupts, and drive real-time displays and alerts, as in the <a href="#coolant-flow-project">coolant flow monitor</a>.</p>
         <ul class="skill-tags"><li>C</li><li>Arduino IDE</li><li>Sensor interfacing</li></ul>
       </article>
       <article class="skill-card reveal">
@@ -531,9 +427,9 @@ try {
       </article>
       <article class="skill-card reveal">
         <p class="skill-index mono">F</p>
-        <h3>Technical documentation</h3>
-        <p>I use Word for manuscripts and engineering reports, Excel to organize simulation data and compare results, and PowerPoint to present methods and findings.</p>
-        <ul class="skill-tags"><li>Word</li><li>Excel</li><li>PowerPoint</li></ul>
+        <h3>Scientific writing and visualization</h3>
+        <p>I post-process CFD contours, generate publication figures and regression plots in Python, and draft structured manuscripts and engineering reports.</p>
+        <ul class="skill-tags"><li>CFD post-processing</li><li>Matplotlib &amp; Seaborn</li><li>Scientific writing</li><li>Git &amp; GitHub</li></ul>
       </article>
     </div></div>
   </div>
@@ -556,16 +452,10 @@ try {
             <h4>BSc in Mechanical Engineering</h4>
             <p>Military Institute of Science and Technology (MIST)</p>
             <dl class="education-facts"><div><dt>Duration</dt><dd>2023–2027 (expected)</dd></div><div><dt>CGPA</dt><dd>3.30/4.00</dd></div></dl>
-          </li>
-          <li class="education-card reveal">
-            <h4>Higher Secondary Certificate (HSC)</h4>
-            <p>BAF Shaheen College Kurmitola</p>
-            <dl class="education-facts"><div><dt>Duration</dt><dd>2020–2022</dd></div><div><dt>GPA</dt><dd>5.00/5.00</dd></div></dl>
-          </li>
-          <li class="education-card reveal">
-            <h4>Secondary School Certificate (SSC)</h4>
-            <p>BAF Shaheen College Kurmitola</p>
-            <dl class="education-facts"><div><dt>Duration</dt><dd>2018–2020</dd></div><div><dt>GPA</dt><dd>4.92/5.00</dd></div></dl>
+            <div class="education-coursework">
+              <span class="coursework-label mono">Relevant coursework</span>
+              <p>Fluid Mechanics · Heat Transfer · Thermodynamics · Numerical Analysis · Control Systems</p>
+            </div>
           </li>
         </ol>
       </section>
@@ -590,18 +480,11 @@ try {
             <p>Practiced SolidWorks modeling and manufacturing design in a workshop organized by MOTO MIST Automotive Club.</p>
             <a class="certificate-link" href="assets/certificates/manufacturing-workshop.pdf" target="_blank" rel="noopener noreferrer">Certificate (PDF) ↗</a>
           </article>
-          <article class="reveal">
-            <p class="activity-date mono">2024 · Coursera</p>
-            <h4>Introduction to Data Analysis Using Microsoft Excel</h4>
-            <p>Completed online coursework on VLOOKUP, IF functions and PivotTables for organizing and analyzing data.</p>
-            <a class="certificate-link" href="assets/certificates/coursera-excel.pdf" target="_blank" rel="noopener noreferrer">Certificate (PDF) ↗</a>
-          </article>
-          <article class="reveal">
-            <p class="activity-date mono">2019 · New Delhi, India</p>
-            <h4>Subroto Cup International Football Tournament</h4>
-            <p>Represented BAF Shaheen School and College, Dhaka, in the Junior Boys U-17 category at the Diamond Jubilee edition.</p>
-            <a class="certificate-link" href="assets/certificates/subroto-cup.pdf" target="_blank" rel="noopener noreferrer">Certificate (PDF) ↗</a>
-          </article>
+        </div>
+        <div class="activity-note reveal">
+          <span class="activity-note-tag mono">Athletics · 2019</span>
+          <p><strong>Subroto Cup International Football Tournament</strong> (New Delhi, India) — Represented BAF Shaheen School &amp; College, Dhaka (U-17).</p>
+          <a class="certificate-link" href="assets/certificates/subroto-cup.pdf" target="_blank" rel="noopener noreferrer">Certificate (PDF) ↗</a>
         </div>
       </section>
     </div>
@@ -651,7 +534,7 @@ try {
     </div>
     <button type="button" class="lightbox-close" autofocus>Close <span aria-hidden="true">×</span></button>
   </div>
-  <figure class="lightbox-figure"><img alt=""><figcaption aria-live="polite"></figcaption></figure>
+  <figure class="lightbox-figure"><div class="lightbox-loader" aria-hidden="true"></div><img alt=""><figcaption aria-live="polite"></figcaption></figure>
   <div class="lightbox-thumbnails" aria-label="Gallery photos"></div>
 </dialog>
 <script src="assets/industrial-experience/gallery.js" defer></script>

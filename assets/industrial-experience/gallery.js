@@ -1,8 +1,9 @@
 const lightbox = document.querySelector('.lightbox');
 
 if (lightbox && typeof lightbox.showModal === 'function') {
-  const image = lightbox.querySelector('.lightbox-figure img');
-  const caption = lightbox.querySelector('figcaption');
+  const figure = lightbox.querySelector('.lightbox-figure');
+  const image = figure.querySelector('img');
+  const caption = figure.querySelector('figcaption');
   const controls = lightbox.querySelector('.lightbox-controls');
   const counter = lightbox.querySelector('.image-count');
   const thumbnails = lightbox.querySelector('.lightbox-thumbnails');
@@ -10,12 +11,33 @@ if (lightbox && typeof lightbox.showModal === 'function') {
   let photos = [];
   let current = 0;
   let opener;
+  let loadToken = 0;
+
+  function preloadAdjacent(index) {
+    if (photos.length < 2) return;
+    [index - 1, index + 1].forEach((offset) => {
+      const target = photos[(offset + photos.length) % photos.length];
+      if (!target) return;
+      const preloader = new Image();
+      preloader.src = target.href;
+    });
+  }
 
   function showPhoto(index) {
     current = (index + photos.length) % photos.length;
     const photo = photos[current];
+    const token = ++loadToken;
+
+    figure.classList.add('is-loading');
+    const finishLoad = () => {
+      if (token === loadToken) figure.classList.remove('is-loading');
+    };
+    image.onload = finishLoad;
+    image.onerror = finishLoad;
     image.alt = photo.querySelector('img').alt;
     image.src = photo.href;
+    if (image.complete && image.naturalWidth > 0) finishLoad();
+
     caption.replaceChildren(...Array.from(
       photo.parentElement.querySelector('figcaption').childNodes,
       node => node.cloneNode(true)
@@ -24,6 +46,7 @@ if (lightbox && typeof lightbox.showModal === 'function') {
     Array.from(thumbnails.children).forEach((button, position) => {
       button.setAttribute('aria-current', String(position === current));
     });
+    preloadAdjacent(current);
   }
 
   function openGallery(links, trigger) {
@@ -35,6 +58,8 @@ if (lightbox && typeof lightbox.showModal === 'function') {
       photos.forEach((photo, index) => {
         const button = document.createElement('button');
         const preview = photo.querySelector('img').cloneNode();
+        preview.loading = 'eager';
+        preview.decoding = 'async';
         button.type = 'button';
         button.setAttribute('aria-label', photo.parentElement.querySelector('figcaption strong').textContent);
         button.dataset.index = index;
@@ -53,6 +78,11 @@ if (lightbox && typeof lightbox.showModal === 'function') {
     trigger.addEventListener('click', () => openGallery(links, trigger));
     trigger.hidden = false;
     fallback.hidden = true;
+  });
+
+  document.querySelectorAll('[data-open-gallery]').forEach(preview => {
+    const trigger = preview.closest('article')?.querySelector('[data-gallery]');
+    if (trigger) preview.addEventListener('click', () => trigger.click());
   });
 
   document.addEventListener('click', event => {
@@ -84,6 +114,8 @@ if (lightbox && typeof lightbox.showModal === 'function') {
     if (event.target === lightbox) lightbox.close();
   });
   lightbox.addEventListener('close', () => {
+    loadToken += 1;
+    figure.classList.remove('is-loading');
     image.removeAttribute('src');
     thumbnails.replaceChildren();
     opener?.focus();

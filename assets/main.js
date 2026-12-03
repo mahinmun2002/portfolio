@@ -123,33 +123,55 @@
   });
 
   // Scrollspy for main nav & research index
-  const setupScrollspy = (containerSelector) => {
+  const createScrollspy = (containerSelector) => {
     const links = Array.from(document.querySelectorAll(`${containerSelector} a[href^="#"]`));
     const targets = links
       .map((link) => ({ link, el: document.querySelector(link.getAttribute('href')) }))
       .filter((item) => item.el);
 
-    if (!targets.length || !('IntersectionObserver' in window)) return;
+    if (!targets.length) return () => {};
 
-    const visible = new Set();
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) visible.add(entry.target);
-        else visible.delete(entry.target);
-      });
-
-      const active = targets.find((item) => visible.has(item.el));
-      if (!active) return;
+    return (triggerY, atBottom) => {
+      let active = null;
+      if (targets[0].el.getBoundingClientRect().top <= triggerY) {
+        if (atBottom && containerSelector === '[data-nav]') {
+          active = targets[targets.length - 1];
+        } else {
+          for (const item of targets) {
+            if (item.el.getBoundingClientRect().top <= triggerY) active = item;
+          }
+        }
+      }
       targets.forEach((item) => {
         if (item === active) item.link.setAttribute('aria-current', 'location');
         else item.link.removeAttribute('aria-current');
       });
-    }, { rootMargin: '-22% 0px -58% 0px', threshold: 0 });
-
-    targets.forEach((item) => observer.observe(item.el));
+    };
   };
-  setupScrollspy('[data-nav]');
-  setupScrollspy('.research-index');
+
+  const spyMain = createScrollspy('[data-nav]');
+  const spyResearch = createScrollspy('.research-index');
+  const updateScrollspy = () => {
+    const headerHeight = header ? header.getBoundingClientRect().height : 70;
+    const triggerY = headerHeight + Math.min(window.innerHeight * 0.28, 220);
+    const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40;
+    spyMain(triggerY, atBottom);
+    spyResearch(triggerY, false);
+  };
+
+  let spyRaf = 0;
+  const scheduleScrollspy = () => {
+    if (spyRaf) return;
+    spyRaf = requestAnimationFrame(() => {
+      spyRaf = 0;
+      updateScrollspy();
+    });
+  };
+
+  updateScrollspy();
+  window.addEventListener('scroll', scheduleScrollspy, { passive: true });
+  window.addEventListener('resize', scheduleScrollspy, { passive: true });
+  window.addEventListener('hashchange', updateScrollspy);
 
   // Scroll reveal
   const revealEls = Array.from(document.querySelectorAll('.reveal'));
@@ -182,68 +204,6 @@
 
         pending.forEach((el) => revealObserver.observe(el));
       }
-    }
-  }
-
-  // Animated counters
-  const countEls = Array.from(document.querySelectorAll('[data-count]'));
-  if (countEls.length) {
-    const animateCount = (el) => {
-      const target = parseFloat(el.dataset.count);
-      const decimals = parseInt(el.dataset.decimals || '0', 10);
-      if (Number.isNaN(target)) return;
-      if (prefersReducedMotion) {
-        el.textContent = target.toFixed(decimals);
-        return;
-      }
-      const duration = 1050;
-      const start = performance.now();
-      const step = (now) => {
-        const t = Math.min((now - start) / duration, 1);
-        const eased = 1 - Math.pow(1 - t, 3);
-        el.textContent = (target * eased).toFixed(decimals);
-        if (t < 1) requestAnimationFrame(step);
-        else el.textContent = target.toFixed(decimals);
-      };
-      requestAnimationFrame(step);
-    };
-
-    if (!('IntersectionObserver' in window) || prefersReducedMotion) {
-      countEls.forEach(animateCount);
-    } else {
-      const countObserver = new IntersectionObserver((entries, obs) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          animateCount(entry.target);
-          obs.unobserve(entry.target);
-        });
-      }, { threshold: 0.35 });
-      countEls.forEach((el) => countObserver.observe(el));
-    }
-  }
-
-  // Smart video autoplay
-  const autoVideos = Array.from(document.querySelectorAll('video[data-autoplay]'));
-  if (autoVideos.length) {
-    autoVideos.forEach((video) => {
-      video.addEventListener('click', () => {
-        if (video.paused) video.play().catch(() => {});
-        else video.pause();
-      });
-    });
-
-    if (!prefersReducedMotion && 'IntersectionObserver' in window) {
-      const videoObserver = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          const video = entry.target;
-          if (entry.isIntersecting) {
-            video.play().catch(() => {});
-          } else {
-            video.pause();
-          }
-        });
-      }, { threshold: 0.25 });
-      autoVideos.forEach((video) => videoObserver.observe(video));
     }
   }
 
