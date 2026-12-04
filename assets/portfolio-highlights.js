@@ -1,6 +1,5 @@
 const highlightSources = {
   publications: '#publications [data-published-paper]',
-  'first-author': '#publications [data-published-paper][data-first-author]',
   'under-review': '[data-under-review]',
   attachments: '#experience .timeline > li > article',
   projects: '#projects .project-grid > article',
