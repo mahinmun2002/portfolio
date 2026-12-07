@@ -76,7 +76,6 @@ try {
   </div>
   <div class="shell hero-bottom-shell hero-summary-bar">
     <p class="hero-summary-line"><a href="#publications">3 peer-reviewed publications · 1 first-author paper</a></p>
-    <div class="flow-legend-badge mono" aria-hidden="true"><span>Background: potential flow</span><span class="legend-bar"></span><span><i>|u|/U</i> 0 → 2</span></div>
   </div>
 </section>
 
@@ -88,187 +87,146 @@ try {
       <h2 id="research-title">Research</h2>
       <nav class="research-index" aria-label="Research sections">
         <a href="#publications">Published papers</a>
+        <a href="#under-review">Biomedical manuscript</a>
+        <a href="#ongoing">Vortex generator manuscript</a>
         <a href="#thesis">Undergraduate thesis</a>
-        <a href="#submitted-manuscripts">Submitted manuscripts</a>
       </nav>
     </div>
     <div class="section-content">
       <div class="paper-grid" id="publications">
         <h3 class="subheading mono">Peer-reviewed publications</h3>
 
-        <!-- Featured First-Author Paper -->
-        <article class="paper featured-paper featured-case-study reveal" data-published-paper data-first-author>
+        <article class="paper featured-paper reveal" data-published-paper data-first-author>
+          <figure class="paper-figure">
+            <a href="assets/pcm-melting-graphical-abstract.webp" data-zoom="" aria-label="Enlarge graphical abstract"><img src="assets/pcm-melting-graphical-abstract-preview.webp" alt="Graphical abstract comparing fin geometries, melting times, and temperature contours." width="820" height="439" decoding="async"></a>
+            <figcaption>Graphical abstract</figcaption>
+          </figure>
           <div class="paper-body">
             <div class="paper-meta">
               <span class="journal">Journal of Energy Storage</span>
+              <a class="chip chip-q1" href="https://www.scimagojr.com/journalsearch.php?q=21100400826&amp;tip=sid" title="Q1 · SCImago 2024 · Energy Engineering and Power Technology" target="_blank" rel="noopener noreferrer">Q1</a>
               <span class="chip chip-role">First author</span>
               <span class="paper-year mono">2026 · Vol. 175 · 123267</span>
             </div>
-            <h4 id="pcm-melting-paper">Branched-Fin Thermal Energy Storage: CFD and Machine-Learning Case Study</h4>
-            <p class="paper-citation"><strong>Muntasim, M.</strong>, Das, A., Arnob, M. M. I., Sarwar, S. T., Ahmed, M. U., &amp; Bhowmick, S. (2026). Machine learning prediction of melting performance of phase change materials with branched fin designs in shell and tube thermal energy storage units. <em>Journal of Energy Storage</em>, 175, 123267.</p>
-
-            <figure class="paper-figure featured-schematic">
-              <a href="assets/pcm-branched-fin-schematic.svg" data-zoom="" aria-label="Enlarge original cross-sectional schematic comparing finless baseline and angled branched fin">
-                <img src="assets/pcm-branched-fin-schematic.svg" alt="Original 2D cross-sectional schematic comparing a finless shell-and-tube phase-change storage unit (106.67 min melting time) with an angled branched-fin configuration (22.50 min melting time, 78.91% reduction)." width="760" height="420" decoding="async">
-              </a>
-              <figcaption>Original portfolio schematic comparing the finless shell-and-tube baseline (106.67 min) with the angled branched-fin configuration (22.50 min).</figcaption>
-            </figure>
-
-            <dl class="case-study-list" aria-label="First-author study summary">
-              <div>
-                <dt>Research question</dt>
-                <dd>How does branched-fin geometry affect PCM melting?</dd>
-              </div>
-              <div>
-                <dt>My contribution</dt>
-                <dd>Study design, CFD simulation and validation, analysis, visualization, and manuscript drafting.</dd>
-              </div>
-              <div>
-                <dt>Main finding</dt>
-                <dd>The angled fin reduced simulated melting time from <strong>106.67 to 22.50 minutes</strong>, a <strong>78.91% reduction</strong> versus the finless baseline.</dd>
-              </div>
-              <div>
-                <dt>Model check</dt>
-                <dd>For two held-out configurations within the study’s parameter range, melting-time prediction errors were <strong>2.81%</strong> and <strong>2.96%</strong> against CFD.</dd>
-              </div>
-            </dl>
-
+            <h4 id="pcm-melting-paper">Machine learning prediction of melting performance of phase change materials with branched fin designs in shell and tube thermal energy storage units</h4>
+            <p class="paper-authors"><strong>Mahin Muntasim</strong>, Arup Das, Md. Maruful Islam Arnob, Syeda Tanjila Sarwar, Misbah Uddin Ahmed, Suvro Bhowmick</p>
+            <p class="paper-result">The angled Y-fin cut simulated melting time from <strong>106.67 to 22.50 min</strong>, a <strong>78.91% reduction</strong> versus the finless baseline.</p>
+            <p class="paper-contribution"><strong>My contribution:</strong> study design, CFD simulations and validation, preparation of data and figures, and manuscript drafting.</p>
             <div class="inline-actions">
-              <a class="text-link" href="https://doi.org/10.1016/j.est.2026.123267" target="_blank" rel="noopener noreferrer">Publisher page ↗</a>
-              <a class="text-link" href="https://github.com/mahinmun2002/pcm-branched-fin-cfd-ml" target="_blank" rel="noopener noreferrer">Publication companion ↗</a>
+              <a class="text-link" href="https://doi.org/10.1016/j.est.2026.123267" target="_blank" rel="noopener noreferrer">Read paper ↗</a>
+              <a class="text-link" href="https://github.com/mahinmun2002/pcm-branched-fin-cfd-ml" target="_blank" rel="noopener noreferrer">Repository ↗</a>
               <button type="button" class="text-link copy-cite" data-citation="Muntasim, M., Das, A., Arnob, M. M. I., Sarwar, S. T., Ahmed, M. U., &amp; Bhowmick, S. (2026). Machine learning prediction of melting performance of phase change materials with branched fin designs in shell and tube thermal energy storage units. Journal of Energy Storage, 175, 123267. https://doi.org/10.1016/j.est.2026.123267">Copy citation</button>
-              <button type="button" class="text-link copy-bibtex" data-bibtex="@article{muntasim2026branched,&#10;  title={Machine learning prediction of melting performance of phase change materials with branched fin designs in shell and tube thermal energy storage units},&#10;  author={Muntasim, Mahin and Das, Arup and Arnob, Md. Maruful Islam and Sarwar, Syeda Tanjila and Ahmed, Misbah Uddin and Bhowmick, Suvro},&#10;  journal={Journal of Energy Storage},&#10;  volume={175},&#10;  pages={123267},&#10;  year={2026},&#10;  doi={10.1016/j.est.2026.123267}&#10;}">Copy BibTeX</button>
             </div>
-            <details class="paper-details"><summary>Methods and citation details<span class="details-indicator" aria-hidden="true"></span></summary><div class="detail-content">
-              <p><strong>Methods summary:</strong> Transient enthalpy-porosity CFD simulations in ANSYS Fluent modeled buoyancy-driven melting across nine shell-and-tube configurations after mesh-sensitivity checks and validation against published liquid-fraction and temperature benchmarks. Simulation outputs trained and evaluated supervised regression models (ANN, Random Forest, and XGBoost), checked against held-out fin geometries simulated independently in CFD.</p>
-              <p><strong>Author role alignment:</strong> Consistent with the published contribution statement (conceptualization, CFD investigation, validation, numerical analysis, visualization, and manuscript preparation).</p>
-              <p class="paper-doi">Official DOI: <a href="https://doi.org/10.1016/j.est.2026.123267" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.est.2026.123267</a></p>
-              <ul aria-label="Tools and methods" class="skill-tags"><li>ANSYS Fluent</li><li>Enthalpy-porosity CFD</li><li>Model validation</li><li>Python / Regression ML</li></ul>
+            <details class="paper-details"><summary>Publication details<span class="details-indicator" aria-hidden="true"></span></summary><div class="detail-content">
+              <p class="paper-doi">DOI <a href="https://doi.org/10.1016/j.est.2026.123267">10.1016/j.est.2026.123267</a></p>
+              <p class="paper-meaning"><strong>Why it matters:</strong> The simulated design could help heat-storage units absorb heat faster.</p>
+              <p>We combined CFD and machine learning to study how branched fins affect phase change material (PCM) melting in a shell-and-tube storage unit.</p>
+              <ul aria-label="Tools and skills" class="skill-tags"><li>CFD</li><li>Machine learning</li><li>Model validation</li></ul>
             </div></details>
           </div>
         </article>
 
-        <!-- Co-authored Paper 2 (Shorter Text-Only Card) -->
-        <article class="paper paper-compact reveal" data-published-paper>
+        <article class="paper reveal" data-published-paper>
+          <figure class="paper-figure">
+            <a href="assets/pcm-charging-discharging-graphical-abstract.webp" data-zoom="" aria-label="Enlarge graphical abstract"><img src="assets/pcm-charging-discharging-graphical-abstract-preview.webp" alt="Graphical abstract showing PCM fin designs, CFD validation, charging and discharging results, and machine-learning model performance." width="820" height="381" decoding="async"></a>
+            <figcaption>Graphical abstract</figcaption>
+          </figure>
           <div class="paper-body">
             <div class="paper-meta">
               <span class="journal">Applied Thermal Engineering</span>
+              <a class="chip chip-q1" href="https://www.scimagojr.com/journalsearch.php?q=13688&amp;tip=sid" title="Q1 · SCImago 2024 · Fluid Flow and Transfer Processes" target="_blank" rel="noopener noreferrer">Q1</a>
               <span class="chip">Co-author</span>
               <span class="paper-year mono">2026 · Vol. 302 · 132081</span>
             </div>
-            <h4 id="pcm-cycle-paper">PCM Thermal Charging and Discharging in Finned Heat Exchangers</h4>
-            <p class="paper-result">Evaluated fin geometries across full melting–solidification storage cycles using transient CFD and regression modeling; an X-tip fin design completed the simulated charging–discharging cycle in <strong>167.25 min</strong> (<strong>38.04% less time</strong> than the rectangular-fin baseline).</p>
-            <p class="paper-contribution"><strong>My contribution:</strong> CFD simulation, methodology, validation, data analysis, and manuscript preparation.</p>
+            <h4 id="pcm-cycle-paper">CFD–ML predictive modeling of PCM thermal charging–discharging behavior using differently designed finned heat exchangers</h4>
+            <p class="paper-authors">Arup Das, Md. Sifat Khan, <strong>Mahin Muntasim</strong>, Syeda Tanjila Sarwar, Md. Maruful Islam Arnob, Suvro Bhowmick, Mohammad Rejaul Haque</p>
+            <p class="paper-result">The optimized X-tip fin completed the simulated charging–discharging cycle in <strong>167.25 min</strong>, <strong>38.04% less time</strong> than the rectangular-fin baseline.</p>
             <div class="inline-actions">
-              <a class="text-link" href="https://doi.org/10.1016/j.applthermaleng.2026.132081" target="_blank" rel="noopener noreferrer">Publisher page ↗</a>
-              <a class="text-link" href="https://github.com/mahinmun2002/pcm-cyclic-fintip-cfd-ml" target="_blank" rel="noopener noreferrer">Publication companion ↗</a>
+              <a class="text-link" href="https://doi.org/10.1016/j.applthermaleng.2026.132081" target="_blank" rel="noopener noreferrer">Read paper ↗</a>
+              <a class="text-link" href="https://github.com/mahinmun2002/pcm-cyclic-fintip-cfd-ml" target="_blank" rel="noopener noreferrer">Repository ↗</a>
               <button type="button" class="text-link copy-cite" data-citation="Das, A., Khan, M. S., Muntasim, M., Sarwar, S. T., Arnob, M. M. I., Bhowmick, S., &amp; Haque, M. R. (2026). CFD–ML predictive modeling of PCM thermal charging–discharging behavior using differently designed finned heat exchangers. Applied Thermal Engineering, 302, 132081. https://doi.org/10.1016/j.applthermaleng.2026.132081">Copy citation</button>
-              <button type="button" class="text-link copy-bibtex" data-bibtex="@article{das2026pcmcycle,&#10;  title={CFD--ML predictive modeling of PCM thermal charging--discharging behavior using differently designed finned heat exchangers},&#10;  author={Das, Arup and Khan, Md. Sifat and Muntasim, Mahin and Sarwar, Syeda Tanjila and Arnob, Md. Maruful Islam and Bhowmick, Suvro and Haque, Mohammad Rejaul},&#10;  journal={Applied Thermal Engineering},&#10;  volume={302},&#10;  pages={132081},&#10;  year={2026},&#10;  doi={10.1016/j.applthermaleng.2026.132081}&#10;}">Copy BibTeX</button>
             </div>
-            <details class="paper-details"><summary>Methods and full citation<span class="details-indicator" aria-hidden="true"></span></summary><div class="detail-content">
-              <p class="paper-authors">Das, A., Khan, M. S., <strong>Muntasim, M.</strong>, Sarwar, S. T., Arnob, M. M. I., Bhowmick, S., &amp; Haque, M. R. (2026). CFD–ML predictive modeling of PCM thermal charging–discharging behavior using differently designed finned heat exchangers. <em>Applied Thermal Engineering</em>, 302, 132081.</p>
-              <p><strong>Methods summary:</strong> Coupled transient phase-change simulations of consecutive thermal charging and discharging phases across finned heat-exchanger cross-sections with supervised machine-learning models trained on time-resolved liquid-fraction and thermal response data.</p>
-              <p class="paper-doi">Official DOI: <a href="https://doi.org/10.1016/j.applthermaleng.2026.132081" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.applthermaleng.2026.132081</a></p>
+            <details class="paper-details"><summary>Publication details<span class="details-indicator" aria-hidden="true"></span></summary><div class="detail-content">
+              <p class="paper-doi">DOI <a href="https://doi.org/10.1016/j.applthermaleng.2026.132081">10.1016/j.applthermaleng.2026.132081</a></p>
+              <p class="paper-meaning"><strong>Why it matters:</strong> The simulated design could shorten the time needed to store and release heat.</p>
+              <p>We compared how heat exchanger fin designs affect melting and solidification across a thermal storage cycle. I contributed to CFD simulations, data analysis, validation, and manuscript drafting.</p>
+              <ul aria-label="Tools and skills" class="skill-tags"><li>CFD</li><li>Machine learning</li></ul>
             </div></details>
           </div>
         </article>
 
-        <!-- Co-authored Paper 3 (Shorter Text-Only Card) -->
-        <article class="paper paper-compact reveal" data-published-paper>
+        <article class="paper reveal" data-published-paper>
+          <figure class="paper-figure">
+            <a href="assets/coronary-arteries-and-pathologies.webp" data-zoom="" aria-label="Enlarge coronary artery models"><img src="assets/coronary-arteries-and-pathologies-preview.webp" alt="Schematic of the left coronary arteries alongside normal, stenosed, and aneurysmal artery models." width="690" height="357" decoding="async"></a>
+            <figcaption>Coronary artery models</figcaption>
+          </figure>
           <div class="paper-body">
             <div class="paper-meta">
               <span class="journal">Simulation Modelling Practice and Theory</span>
+              <a class="chip chip-q1" href="https://www.scimagojr.com/journalsearch.php?q=12189&amp;tip=sid" title="Q1 · SCImago 2024 · Modeling and Simulation" target="_blank" rel="noopener noreferrer">Q1</a>
               <span class="chip">Co-author</span>
               <span class="paper-year mono">2026 · Vol. 153 · 103346</span>
             </div>
-            <h4 id="coronary-flow-paper">Coronary Hemodynamic Prediction Under Pathological Blood Rheology</h4>
-            <p class="paper-result">Combined pulsatile CFD across healthy, stenosed, and aneurysmal left coronary artery models with machine learning; XGBoost predicted branch velocity targets and wall shear stress with test <strong>R² = 0.9332–0.9994</strong>.</p>
-            <p class="paper-contribution"><strong>My contribution:</strong> Preliminary model design, CFD simulation, data collection, results analysis, and manuscript review.</p>
+            <h4 id="coronary-flow-paper">A CFD–machine learning approach to coronary hemodynamic prediction under pathological blood rheology and complex vascular conditions</h4>
+            <p class="paper-authors">Arup Das, Syeda Tanjila Sarwar, <strong>Mahin Muntasim</strong>, Md. Sifat Khan, Suvro Bhowmick, Md. Maruful Islam Arnob, Mohammad Rejaul Haque</p>
+            <p class="paper-result">XGBoost achieved test <strong>R² = 0.9332–0.9994</strong> across two coronary branch velocity targets and wall shear stress.</p>
             <div class="inline-actions">
-              <a class="text-link" href="https://doi.org/10.1016/j.simpat.2026.103346" target="_blank" rel="noopener noreferrer">Publisher page ↗</a>
-              <a class="text-link" href="https://github.com/mahinmun2002/coronary-hemodynamics-cfd-ml" target="_blank" rel="noopener noreferrer">Publication companion ↗</a>
+              <a class="text-link" href="https://doi.org/10.1016/j.simpat.2026.103346" target="_blank" rel="noopener noreferrer">Read paper ↗</a>
+              <a class="text-link" href="https://github.com/mahinmun2002/coronary-hemodynamics-cfd-ml" target="_blank" rel="noopener noreferrer">Repository ↗</a>
               <button type="button" class="text-link copy-cite" data-citation="Das, A., Sarwar, S. T., Muntasim, M., Khan, M. S., Bhowmick, S., Arnob, M. M. I., &amp; Haque, M. R. (2026). A CFD–machine learning approach to coronary hemodynamic prediction under pathological blood rheology and complex vascular conditions. Simulation Modelling Practice and Theory, 153, 103346. https://doi.org/10.1016/j.simpat.2026.103346">Copy citation</button>
-              <button type="button" class="text-link copy-bibtex" data-bibtex="@article{das2026coronary,&#10;  title={A CFD--machine learning approach to coronary hemodynamic prediction under pathological blood rheology and complex vascular conditions},&#10;  author={Das, Arup and Sarwar, Syeda Tanjila and Muntasim, Mahin and Khan, Md. Sifat and Bhowmick, Suvro and Arnob, Md. Maruful Islam and Haque, Mohammad Rejaul},&#10;  journal={Simulation Modelling Practice and Theory},&#10;  volume={153},&#10;  pages={103346},&#10;  year={2026},&#10;  doi={10.1016/j.simpat.2026.103346}&#10;}">Copy BibTeX</button>
             </div>
-            <details class="paper-details"><summary>Methods and full citation<span class="details-indicator" aria-hidden="true"></span></summary><div class="detail-content">
-              <p class="paper-authors">Das, A., Sarwar, S. T., <strong>Muntasim, M.</strong>, Khan, M. S., Bhowmick, S., Arnob, M. M. I., &amp; Haque, M. R. (2026). A CFD–machine learning approach to coronary hemodynamic prediction under pathological blood rheology and complex vascular conditions. <em>Simulation Modelling Practice and Theory</em>, 153, 103346.</p>
-              <p><strong>Methods summary:</strong> Simulated transient pulsatile blood flow with non-Newtonian rheological models in normal and diseased arterial bifurcations, generating parametric datasets to benchmark regression surrogates for velocity and wall shear stress prediction.</p>
-              <p class="paper-doi">Official DOI: <a href="https://doi.org/10.1016/j.simpat.2026.103346" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.simpat.2026.103346</a></p>
+            <details class="paper-details"><summary>Publication details<span class="details-indicator" aria-hidden="true"></span></summary><div class="detail-content">
+              <p class="paper-doi">DOI <a href="https://doi.org/10.1016/j.simpat.2026.103346">10.1016/j.simpat.2026.103346</a></p>
+              <p class="paper-meaning"><strong>Why it matters:</strong> Close predictions of simulated blood flow could reduce the need for slow, repeated simulations.</p>
+              <p>We studied pulsatile coronary blood flow in healthy and diseased artery geometries. I contributed to preliminary model design, CFD simulations, data collection, analysis, and manuscript review.</p>
+              <ul aria-label="Tools and skills" class="skill-tags"><li>CFD</li><li>Machine learning</li><li>Hemodynamic modeling</li></ul>
             </div></details>
           </div>
         </article>
       </div>
 
-      <!-- Undergraduate Thesis -->
-      <section class="review-section research-subsection reveal" id="thesis" aria-labelledby="thesis-section-title">
+      <div class="manuscript-grid">
+        <section aria-labelledby="review-title" class="review-section reveal" id="under-review">
+          <h3 id="review-title" class="subheading mono">Biomedical manuscript</h3>
+          <article class="paper review-paper" data-under-review>
+            <div class="paper-meta"><span class="chip chip-status">Under peer review</span><span class="chip chip-role">First author</span></div>
+            <h4 id="bypass-paper">Cardiopulmonary bypass under normal and hypertensive inflows</h4>
+            <p class="paper-result">Fluid-flow simulations and machine learning examine how bypass geometry, blood properties, and inlet pressure affect blood flow and wall shear stress in a model of the pulmonary artery.</p>
+            <div class="inline-actions">
+              <a class="text-link" href="https://github.com/mahinmun2002/cardiopulmonary-bypass-cfd-ml" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+            </div>
+          </article>
+        </section>
+        <section class="review-section reveal" id="ongoing" aria-labelledby="vortex-section-title">
+          <h3 id="vortex-section-title" class="subheading mono">Vortex generator manuscript</h3>
+          <article class="paper review-paper" aria-labelledby="vortex-paper-title" data-under-review>
+            <div class="paper-meta"><span class="chip chip-status">Under review</span><span class="chip">Co-author</span></div>
+            <h4 id="vortex-paper-title">Bio-inspired vortex generators for tubular heat exchangers</h4>
+            <p class="paper-result">CFD and machine learning compare bio-inspired inserts for tubular heat exchangers and predict their effects on heat transfer and flow resistance.</p>
+            <div class="inline-actions">
+              <a class="text-link" href="https://github.com/mahinmun2002/bioinspired-vortex-generator-cfd-ml" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+            </div>
+          </article>
+        </section>
+      </div>
+
+      <section class="review-section reveal" id="thesis" aria-labelledby="thesis-section-title">
         <h3 id="thesis-section-title" class="subheading mono">Undergraduate thesis</h3>
         <article class="paper review-paper thesis-paper" aria-labelledby="thesis-title">
-          <div class="paper-meta">
-            <span class="journal">BSc Thesis · MIST Mechanical Engineering</span>
-            <span class="chip chip-status">In progress</span>
-            <span class="chip chip-planned">Validation &amp; parametric runs: Planned</span>
-          </div>
-          <h4 id="thesis-title">Supercritical CO₂ Flow and Heat Transfer in Microchannels</h4>
-          <dl class="case-study-list" aria-label="Undergraduate thesis scope and status">
-            <div>
-              <dt>Research question</dt>
-              <dd>How do microchannel geometry and operating conditions near the pseudocritical point govern convective heat transfer and pressure drop in supercritical CO₂ (sCO₂) compact cooling channels?</dd>
-            </div>
-            <div>
-              <dt>My role</dt>
-              <dd>Undergraduate thesis researcher conducting problem formulation, parametric study design, and CFD modeling at MIST.</dd>
-            </div>
-            <div>
-              <dt>Completed scope</dt>
-              <dd>Defined the research scope and structured the parametric investigation matrix across 6 microchannel designs (1 baseline + 5 geometric variants) and operating variables below.</dd>
-            </div>
-            <div>
-              <dt>Planned work</dt>
-              <dd><strong>Planned:</strong> Thermophysical property benchmark validation against published sCO₂ tube/channel data, mesh-independence verification, and full parametric CFD simulations.</dd>
-            </div>
-          </dl>
-          <p class="matrix-caption mono">Planned simulation matrix</p>
+          <div class="paper-meta"><span class="chip chip-status">In progress</span></div>
+          <h4 id="thesis-title">Supercritical CO₂ flow and heat transfer in microchannels</h4>
+          <p class="paper-result">I plan to use CFD to study how operating conditions and channel geometry affect flow and heat transfer in microchannels using supercritical CO₂ (sCO₂).</p>
           <dl class="thesis-parameters" aria-label="Planned simulation variables">
-            <div><dt>Pressure levels</dt><dd>3 <span>Planned</span></dd></div>
-            <div><dt>Mass flow rates</dt><dd>4 <span>Planned</span></dd></div>
+            <div><dt>Pressure levels</dt><dd>3</dd></div>
+            <div><dt>Gravity conditions</dt><dd>2</dd></div>
+            <div><dt>Mass flow rates</dt><dd>4</dd></div>
             <div><dt>Channel designs</dt><dd>6 <span>1 baseline + 5 variants</span></dd></div>
-            <div><dt>Heat flux levels</dt><dd>2 <span>Planned</span></dd></div>
-            <div><dt>Gravity conditions</dt><dd>2 <span>Planned</span></dd></div>
+            <div><dt>Heat flux levels</dt><dd>2</dd></div>
           </dl>
           <div class="inline-actions">
-            <a class="text-link" href="https://github.com/mahinmun2002/sco2-microchannel-heat-sink-thesis" target="_blank" rel="noopener noreferrer">Thesis overview (GitHub) ↗</a>
+            <a class="text-link" href="https://github.com/mahinmun2002/sco2-microchannel-heat-sink-thesis" target="_blank" rel="noopener noreferrer">Repository ↗</a>
           </div>
         </article>
-      </section>
-
-      <!-- Submitted Manuscripts (Kept Separate from Published Papers) -->
-      <section class="research-subsection reveal" id="submitted-manuscripts" aria-labelledby="submitted-title">
-        <h3 id="submitted-title" class="subheading mono">Submitted manuscripts (separate from published papers)</h3>
-        <div class="manuscript-grid">
-          <article class="paper review-paper" id="under-review" aria-labelledby="bypass-paper" data-under-review>
-            <div class="paper-meta">
-              <span class="chip chip-status">Submitted · Under peer review</span>
-              <span class="chip chip-role">First author</span>
-            </div>
-            <h4 id="bypass-paper">Cardiopulmonary Bypass Under Normal and Hypertensive Inflows</h4>
-            <p class="paper-result">CFD simulations and machine-learning analysis examining how bypass geometry, non-Newtonian blood properties, and hypertensive inlet conditions affect flow distribution and wall shear stress in a pulmonary artery model.</p>
-            <div class="inline-actions">
-              <a class="text-link" href="https://github.com/mahinmun2002/cardiopulmonary-bypass-cfd-ml" target="_blank" rel="noopener noreferrer">Study overview (GitHub) ↗</a>
-            </div>
-          </article>
-
-          <article class="paper review-paper" id="ongoing" aria-labelledby="vortex-paper-title" data-under-review>
-            <div class="paper-meta">
-              <span class="chip chip-status">Submitted · Under peer review</span>
-              <span class="chip">Co-author</span>
-            </div>
-            <h4 id="vortex-paper-title">Bio-Inspired Vortex Generators for Tubular Heat Exchangers</h4>
-            <p class="paper-result">CFD and machine-learning study comparing bio-inspired vortex-generator inserts in tubular heat exchangers to evaluate convective heat-transfer enhancement relative to flow resistance.</p>
-            <div class="inline-actions">
-              <a class="text-link" href="https://github.com/mahinmun2002/bioinspired-vortex-generator-cfd-ml" target="_blank" rel="noopener noreferrer">Study overview (GitHub) ↗</a>
-            </div>
-          </article>
-        </div>
       </section>
     </div>
   </div>

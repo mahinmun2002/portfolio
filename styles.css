@@ -990,12 +990,14 @@ details[open] > summary .details-indicator::before { content: "−"; }
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.15rem;
+  margin-top: 2rem;
 }
 .review-section { min-width: 0; }
+#thesis.review-section { margin-top: 2rem; }
 .review-paper {
   grid-template-columns: minmax(0, 1fr);
   gap: 0.5rem;
-  height: 100%;
+  height: calc(100% - 2rem);
 }
 .review-paper .paper-meta { margin-bottom: 0.2rem; }
 .compact-figure { margin-top: 0.65rem; }

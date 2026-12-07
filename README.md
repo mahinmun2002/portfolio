@@ -6,10 +6,9 @@ Academic portfolio for **Mahin Muntasim**, Mechanical Engineering undergraduate 
 
 ## Structure
 
-- `index.html` — Semantic single-page portfolio covering Research (featured first-author *Journal of Energy Storage* case study, co-authored peer-reviewed publications, ongoing sCO₂ microchannel undergraduate thesis, and submitted manuscripts), Projects (volumetric flowmeter calibration and SolidWorks CAD), Skills, Industrial Experience (BITAC & Energypac), Background (Education & Certificates), and Contact.
+- `index.html` — Semantic single-page portfolio covering Research (3 Q1 peer-reviewed papers, 2 manuscripts under peer review, and ongoing sCO₂ microchannel undergraduate thesis), Projects (volumetric flowmeter calibration and SolidWorks CAD), Skills, Industrial Experience (BITAC & Energypac), Background (Education & Certificates), and Contact.
 - `styles.css` — Engineering Blueprint × CFD theme with dark/light mode support, reduced-motion handling, and responsive phone/desktop layouts.
-- `assets/pcm-branched-fin-schematic.svg` — Original 2D cross-sectional schematic comparing the finless baseline and angled branched-fin PCM configurations.
-- `assets/main.js` — Potential-flow cylinder canvas animation, scroll-spy navigation, theme switcher, and clipboard citation/BibTeX copy.
+- `assets/main.js` — Potential-flow cylinder canvas animation, scroll-spy navigation, theme switcher, and clipboard citation copy.
 - `assets/industrial-experience/gallery.js` — Accessible `<dialog>` image lightbox with keyboard and thumbnail navigation.
 - `.nojekyll` — Ensures GitHub Pages serves static assets directly.
 
