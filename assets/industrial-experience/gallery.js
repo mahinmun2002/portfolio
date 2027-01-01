@@ -49,7 +49,7 @@ if (lightbox && typeof lightbox.showModal === 'function') {
     preloadAdjacent(current);
   }
 
-  function openGallery(links, trigger) {
+  function openGallery(links, trigger, initialIndex = 0) {
     photos = links;
     opener = trigger;
     controls.hidden = photos.length < 2;
@@ -68,7 +68,7 @@ if (lightbox && typeof lightbox.showModal === 'function') {
         thumbnails.append(button);
       });
     }
-    showPhoto(0);
+    showPhoto(initialIndex);
     lightbox.showModal();
   }
 
@@ -78,6 +78,28 @@ if (lightbox && typeof lightbox.showModal === 'function') {
     trigger.addEventListener('click', () => openGallery(links, trigger));
     trigger.hidden = false;
     fallback.hidden = true;
+    // Use existing thumbnails as direct, keyboard-accessible gallery entry points.
+    const experience = trigger.closest('.experience');
+    if (experience && links.length) {
+      const previews = document.createElement('div');
+      previews.className = 'experience-preview';
+      links.slice(0, 3).forEach((photo, index) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.setAttribute('aria-haspopup', 'dialog');
+        const img = photo.querySelector('img').cloneNode(true);
+        const label = photo.parentElement.querySelector('figcaption strong')?.textContent || img.alt;
+        img.alt = '';
+        img.loading = 'lazy';
+        const name = document.createElement('span');
+        name.textContent = label;
+        button.setAttribute('aria-label', 'Enlarge ' + label);
+        button.append(img, name);
+        button.addEventListener('click', () => openGallery(links, button, index));
+        previews.append(button);
+      });
+      trigger.closest('.experience-actions').before(previews);
+    }
   });
 
   document.querySelectorAll('[data-open-gallery]').forEach(preview => {

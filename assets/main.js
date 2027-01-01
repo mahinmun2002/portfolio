@@ -1,5 +1,6 @@
 (() => {
-  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let prefersReducedMotion = motionPreference.matches;
 
   // Dynamic year
   const yearEl = document.querySelector('[data-year]');
@@ -56,7 +57,7 @@
       themeToggle.setAttribute('aria-pressed', String(isLight));
     }
     if (themeMeta) {
-      themeMeta.setAttribute('content', isLight ? '#f4f7fb' : '#070c18');
+      themeMeta.setAttribute('content', isLight ? '#F8FAFC' : '#0B1120');
     }
   };
   syncThemeUI();
@@ -112,6 +113,7 @@
     return copied;
   };
 
+  const copyStates = new WeakMap();
   document.addEventListener('click', async (event) => {
     const btn = event.target.closest('[data-citation], [data-bibtex]');
     if (!btn) return;
@@ -120,6 +122,19 @@
     if (!text) return;
     const ok = await copyText(text);
     showToast(ok ? (isBibtex ? 'BibTeX copied to clipboard' : 'Citation copied to clipboard') : 'Copy unavailable in this browser');
+    if (ok) {
+      const previous = copyStates.get(btn);
+      const label = previous?.label || btn.textContent;
+      if (previous) clearTimeout(previous.timer);
+      btn.textContent = 'Copied';
+      btn.classList.add('is-copied');
+      const timer = setTimeout(() => {
+        btn.textContent = label;
+        btn.classList.remove('is-copied');
+        copyStates.delete(btn);
+      }, 2000);
+      copyStates.set(btn, { label, timer });
+    }
   });
 
   // Scrollspy for main nav & research index
@@ -226,27 +241,8 @@
       let particles = [];
 
       const speedColor = (speed, isLight) => {
-        // Map normalized speed |u|/U in [0, 2] to blue -> cyan -> amber
-        const s = Math.max(0, Math.min(2, speed)) / 2;
-        if (s < 0.45) {
-          const k = s / 0.45;
-          const r = Math.round(29 + (6 - 29) * k);
-          const g = Math.round(78 + (182 - 78) * k);
-          const b = Math.round(216 + (212 - 216) * k);
-          return `rgba(${r},${g},${b},${isLight ? 0.55 : 0.72})`;
-        }
-        if (s < 0.75) {
-          const k = (s - 0.45) / 0.3;
-          const r = Math.round(6 + (34 - 6) * k);
-          const g = Math.round(182 + (211 - 182) * k);
-          const b = Math.round(212 + (238 - 212) * k);
-          return `rgba(${r},${g},${b},${isLight ? 0.65 : 0.85})`;
-        }
-        const k = (s - 0.75) / 0.25;
-        const r = Math.round(34 + (249 - 34) * k);
-        const g = Math.round(211 + (115 - 211) * k);
-        const b = Math.round(238 + (22 - 238) * k);
-        return `rgba(${r},${g},${b},${isLight ? 0.78 : 0.92})`;
+        const opacity = 0.22 + 0.58 * Math.min(1, Math.max(0, speed / 2));
+        return isLight ? `rgba(2,132,199,${opacity})` : `rgba(56,189,248,${opacity})`;
       };
 
       const velocityAt = (x, y) => {
@@ -353,7 +349,7 @@
       };
 
       const tick = () => {
-        if (!isHeroVisible || prefersReducedMotion) {
+        if (!isHeroVisible || document.hidden || prefersReducedMotion) {
           rafId = 0;
           return;
         }
@@ -399,11 +395,24 @@
           renderStatic();
           return;
         }
-        if (!rafId && isHeroVisible) {
+        if (!rafId && isHeroVisible && !document.hidden) {
           rafId = requestAnimationFrame(tick);
         }
       };
 
+      const stopLoop = () => {
+        if (rafId) cancelAnimationFrame(rafId);
+        rafId = 0;
+      };
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) stopLoop();
+        else startLoop();
+      });
+      motionPreference.addEventListener('change', (event) => {
+        prefersReducedMotion = event.matches;
+        stopLoop();
+        startLoop();
+      });
       updateGeometry();
       startLoop();
 

@@ -1,20 +1,21 @@
-# Mahin Muntasim — Academic & Thermal-Fluid Research Portfolio
+# Mahin Muntasim — Academic & Engineering Portfolio
 
 Live site: **https://mahinmun2002.github.io/portfolio/**
 
-Academic portfolio for **Mahin Muntasim**, Mechanical Engineering undergraduate at the **Military Institute of Science and Technology (MIST)** (expected 2027), using Computational Fluid Dynamics (CFD) and machine learning to study heat transfer in thermal energy storage and compact cooling systems.
+Academic portfolio for **Mahin Muntasim**, Mechanical Engineering undergraduate at the **Military Institute of Science and Technology (MIST)** (expected 2027), focused on Computational Fluid Dynamics (CFD), heat transfer, thermal energy storage, coronary hemodynamics, and data-driven fluid mechanics.
 
 ## Structure
 
-- `index.html` — Semantic single-page portfolio covering Research (3 Q1 peer-reviewed papers, 2 manuscripts under peer review, and ongoing sCO₂ microchannel undergraduate thesis), Projects (volumetric flowmeter calibration and SolidWorks CAD), Skills, Industrial Experience (BITAC & Energypac), Background (Education & Certificates), and Contact.
-- `styles.css` — Engineering Blueprint × CFD theme with dark/light mode support, reduced-motion handling, and responsive phone/desktop layouts.
-- `assets/main.js` — Potential-flow cylinder canvas animation, scroll-spy navigation, theme switcher, and clipboard citation copy.
-- `assets/industrial-experience/gallery.js` — Accessible `<dialog>` image lightbox with keyboard and thumbnail navigation.
+- `index.html` — Semantic single-page portfolio covering Research (3 Q1 papers, 2 manuscripts under peer review, undergraduate thesis), Projects, Industrial Experience (BITAC & Energypac), Skills, Background, and Contact.
+- `styles.css` — Engineering Blueprint × CFD theme with dark/light mode support and responsive layouts.
+- `assets/main.js` — Potential-flow cylinder canvas animation, scroll-spy navigation, theme switcher, and clipboard citation/BibTeX copy.
+- `assets/industrial-experience/gallery.js` — Accessible `<dialog>` image lightbox with preloading and thumbnail navigation.
+- `assets/` — Optimized WebP figures, CAD renders, hardware schematics, CV, and certificates.
 - `.nojekyll` — Ensures GitHub Pages serves static assets directly.
 
 ## Local Preview
 
-Open `index.html` directly in a browser, or serve locally:
+Open `index.html` directly in a browser, or serve locally with Node/Python:
 
 ```bash
 npx serve .
