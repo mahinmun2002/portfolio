@@ -12,6 +12,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
 <link href="styles.css" rel="stylesheet">
 <link href="assets/research-explorer.css" rel="stylesheet">
+<link href="assets/sections-upgrade.css" rel="stylesheet">
 <script>
 document.documentElement.classList.add('js');
 try {
@@ -218,252 +219,370 @@ try {
         </article>
       </div>
 
-      <div class="manuscript-grid">
-        <section aria-labelledby="review-title" class="review-section reveal" id="under-review">
-          <h3 id="review-title" class="subheading mono">Biomedical manuscript</h3>
-          <article class="paper review-paper" data-under-review>
-            <div class="paper-meta"><span class="chip chip-status">Under peer review</span><span class="chip chip-role">First author</span></div>
-            <h4 id="bypass-paper">Cardiopulmonary bypass under normal and hypertensive inflows</h4>
-            <p class="paper-result">Fluid-flow simulations and machine learning examine how bypass geometry, blood properties, and inlet pressure affect blood flow and wall shear stress in a model of the pulmonary artery.</p>
-            <div class="inline-actions">
-              <a class="text-link" href="https://github.com/mahinmun2002/cardiopulmonary-bypass-cfd-ml" target="_blank" rel="noopener noreferrer">Repository ↗</a>
-            </div>
-          </article>
-        </section>
-        <section class="review-section reveal" id="ongoing" aria-labelledby="vortex-section-title">
-          <h3 id="vortex-section-title" class="subheading mono">Vortex generator manuscript</h3>
-          <article class="paper review-paper" aria-labelledby="vortex-paper-title" data-under-review>
-            <div class="paper-meta"><span class="chip chip-status">Under review</span><span class="chip">Co-author</span></div>
-            <h4 id="vortex-paper-title">Bio-inspired vortex generators for tubular heat exchangers</h4>
-            <p class="paper-result">CFD and machine learning compare bio-inspired inserts for tubular heat exchangers and predict their effects on heat transfer and flow resistance.</p>
-            <div class="inline-actions">
-              <a class="text-link" href="https://github.com/mahinmun2002/bioinspired-vortex-generator-cfd-ml" target="_blank" rel="noopener noreferrer">Repository ↗</a>
-            </div>
-          </article>
-        </section>
-      </div>
-
-      <section class="review-section reveal" id="thesis" aria-labelledby="thesis-section-title">
-        <h3 id="thesis-section-title" class="subheading mono">Undergraduate thesis</h3>
-        <article class="paper review-paper thesis-paper" aria-labelledby="thesis-title">
-          <div class="paper-meta"><span class="chip chip-status">In progress</span></div>
-          <h4 id="thesis-title">Supercritical CO₂ flow and heat transfer in microchannels</h4>
-          <p class="paper-result">I plan to use CFD to study how operating conditions and channel geometry affect flow and heat transfer in microchannels using supercritical CO₂ (sCO₂).</p>
-          <dl class="thesis-parameters" aria-label="Planned simulation variables">
-            <div><dt>Pressure levels</dt><dd>3</dd></div>
-            <div><dt>Gravity conditions</dt><dd>2</dd></div>
-            <div><dt>Mass flow rates</dt><dd>4</dd></div>
-            <div><dt>Channel designs</dt><dd>6 <span>1 baseline + 5 variants</span></dd></div>
-            <div><dt>Heat flux levels</dt><dd>2</dd></div>
-          </dl>
-          <div class="inline-actions">
-            <a class="text-link" href="https://github.com/mahinmun2002/sco2-microchannel-heat-sink-thesis" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+            <section class="rp-pipeline" aria-labelledby="pipeline-title">
+        <div class="rp-header">
+          <div class="rp-header-text">
+            <p class="rp-eyebrow">SHEET 02 · WORK NOT YET PUBLISHED</p>
+            <h3 class="rp-title" id="pipeline-title">Research in the pipeline</h3>
           </div>
-        </article>
+          <div class="rp-pills">
+            <span class="rp-pill rp-pill--amber">2 under review</span>
+            <span class="rp-pill rp-pill--cyan">1 thesis in progress</span>
+          </div>
+          <svg class="rp-streamline" viewBox="0 0 240 92" aria-hidden="true">
+            <path d="M4,18 C75,18 96,10 120,10 C144,10 165,18 236,18"/>
+            <path d="M4,32 C68,32 88,20 120,20 C152,20 172,32 236,32"/>
+            <path d="M4,60 C68,60 88,72 120,72 C152,72 172,60 236,60"/>
+            <path d="M4,74 C75,74 96,82 120,82 C144,82 165,74 236,74"/>
+            <circle cx="120" cy="46" r="14"/>
+          </svg>
+        </div>
+        <div class="rp-grid">
+          <article class="rp-card rp-card--review" id="under-review">
+            <span class="rp-badge rp-badge--amber">Under review · First author</span>
+            <h4 class="rp-card-title" id="bypass-paper">Cardiopulmonary bypass under normal and hypertensive inflows</h4>
+            <p class="rp-card-desc">Effect of bypass geometry, blood properties and inlet pressure on flow and wall shear stress.</p>
+            <div class="rp-track" aria-label="Progress: In progress, currently Under review">
+              <span class="rp-stage rp-stage--1"><span class="rp-dot" aria-hidden="true"></span>In progress</span>
+              <span class="rp-line rp-line--1" aria-hidden="true"></span>
+              <span class="rp-stage rp-stage--2"><span class="rp-dot" aria-hidden="true"></span>Under review</span>
+              <span class="rp-line rp-line--2" aria-hidden="true"></span>
+              <span class="rp-stage rp-stage--3"><span class="rp-dot" aria-hidden="true"></span>Published</span>
+            </div>
+            <div class="rp-card-footer">
+              <a class="rp-repo-link" href="https://github.com/mahinmun2002/cardiopulmonary-bypass-cfd-ml" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+            </div>
+          </article>
+
+          <article class="rp-card rp-card--review" id="ongoing">
+            <span class="rp-badge rp-badge--amber">Under review · Co-author</span>
+            <h4 class="rp-card-title" id="vortex-paper-title">Bio-inspired vortex generators for tubular heat exchangers</h4>
+            <p class="rp-card-desc">Effect of bio-inspired inserts on heat transfer and flow resistance.</p>
+            <div class="rp-track" aria-label="Progress: In progress, currently Under review">
+              <span class="rp-stage rp-stage--1"><span class="rp-dot" aria-hidden="true"></span>In progress</span>
+              <span class="rp-line rp-line--1" aria-hidden="true"></span>
+              <span class="rp-stage rp-stage--2"><span class="rp-dot" aria-hidden="true"></span>Under review</span>
+              <span class="rp-line rp-line--2" aria-hidden="true"></span>
+              <span class="rp-stage rp-stage--3"><span class="rp-dot" aria-hidden="true"></span>Published</span>
+            </div>
+            <div class="rp-card-footer">
+              <a class="rp-repo-link" href="https://github.com/mahinmun2002/bioinspired-vortex-generator-cfd-ml" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+            </div>
+          </article>
+
+          <article class="rp-card rp-card--progress" id="thesis">
+            <span class="rp-badge rp-badge--cyan">In progress · Undergraduate thesis</span>
+            <h4 class="rp-card-title" id="thesis-title">Supercritical CO₂ flow and heat transfer in microchannels</h4>
+            <p class="rp-card-desc">Effect of operating conditions and channel geometry, studied with CFD.</p>
+            <div class="rp-track" aria-label="Progress: currently In progress">
+              <span class="rp-stage rp-stage--1"><span class="rp-dot" aria-hidden="true"></span>In progress</span>
+              <span class="rp-line rp-line--1" aria-hidden="true"></span>
+              <span class="rp-stage rp-stage--2"><span class="rp-dot" aria-hidden="true"></span>Under review</span>
+              <span class="rp-line rp-line--2" aria-hidden="true"></span>
+              <span class="rp-stage rp-stage--3"><span class="rp-dot" aria-hidden="true"></span>Published</span>
+            </div>
+            <div class="rp-card-footer">
+              <a class="rp-repo-link" href="https://github.com/mahinmun2002/sco2-microchannel-heat-sink-thesis" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+            </div>
+          </article>
+        </div>
       </section>
     </div>
   </div>
 </section>
 
 <!-- ============ PROJECTS ============ -->
-<section aria-labelledby="projects-title" class="section project-section" id="projects">
-  <div class="shell section-grid">
-    <div class="section-heading">
-      <p class="section-number mono">02</p>
-      <h2 id="projects-title">Projects</h2>
-      <p class="section-intro">Design, prototyping and measurement work from coursework and personal builds.</p>
+<section aria-labelledby="projects-title" class="pj-section" id="projects">
+  <div class="pj-shell">
+    <div class="pj-header">
+      <p class="pj-eyebrow">02 · DESIGN &amp; HARDWARE</p>
+      <h2 class="pj-title" id="projects-title">Projects</h2>
+      <p class="pj-intro">Design, prototyping and measurement work from coursework and personal builds.</p>
     </div>
-    <div class="section-content">
-      <div class="project-grid">
 
-        <article class="project-card reveal">
-          <button type="button" class="project-media project-media-split project-media-cad-split" data-open-gallery aria-label="Open SolidWorks render gallery for Six-Cylinder Radial Engine and Aircraft Assembly">
+    <div class="pj-grid">
+      <article class="pj-card">
+        <div class="pj-media-wrap">
+          <button type="button" class="pj-media-box" data-open-gallery aria-label="Open SolidWorks render gallery for Six-Cylinder Radial Engine and Aircraft Assembly">
             <img src="assets/media/radial-engine-render.webp" width="720" height="654" alt="SolidWorks render of the six-cylinder radial engine subassembly" decoding="async">
             <img src="assets/media/rotor-render.webp" width="720" height="620" alt="SolidWorks render of the propeller rotor and bevel-gear subassembly" decoding="async">
-            <span class="media-tag mono">Engine &amp; rotor CAD · 4 views</span>
           </button>
-          <div class="project-body">
-            <p class="eyebrow mono">ME-260 · Team project</p>
-            <h3 id="radial-engine-project">Six-Cylinder Radial Engine and Aircraft Assembly</h3>
-            <p>I modeled the pistons, connecting rods, crankshaft, and rotor in SolidWorks, then helped bring those parts together into subassemblies for the six-cylinder radial engine.</p>
-            <dl class="project-stats">
-              <div><dt>Components</dt><dd>36</dd></div>
-              <div><dt>Subassemblies</dt><dd>4</dd></div>
-              <div><dt>Top-level assembly</dt><dd>1</dd></div>
-            </dl>
-            <ul aria-label="Tools and skills" class="skill-tags"><li>SolidWorks</li><li>3D part modeling</li><li>Assembly design</li><li>Motion study</li></ul>
-            <div class="project-actions">
-              <a class="project-action primary-action" href="https://github.com/mahinmun2002/six-cylinder-radial-engine-solidworks/blob/main/6%20Cylinder%20Radial%20Engine%20Plane.zip" target="_blank" rel="noopener noreferrer">CAD files on GitHub ↗</a>
-              <a class="project-action" href="https://github.com/mahinmun2002/six-cylinder-radial-engine-solidworks/blob/main/Report.pdf" target="_blank" rel="noopener noreferrer">Report ↗</a>
-              <a class="project-action" href="https://youtu.be/nfhkMRqAlxc" target="_blank" rel="noopener noreferrer">Full animation ↗</a>
-              <button type="button" hidden class="project-action gallery-trigger" data-gallery aria-haspopup="dialog">View renders</button>
-              <details class="gallery-fallback"><summary>View renders</summary><div class="training-photos"><div class="training-grid">
-                <figure><a class="training-photo" href="assets/media/radial-engine-render.webp"><img src="assets/media/radial-engine-render.webp" width="720" height="654" alt="Rendered six-cylinder radial engine on its mounting frame" loading="lazy" decoding="async"></a><figcaption><strong>Radial engine subassembly</strong><span class="photo-context">Six cylinders around a common crankcase, mounted on a bearing support.</span></figcaption></figure>
-                <figure><a class="training-photo" href="assets/media/rotor-render.webp"><img src="assets/media/rotor-render.webp" alt="Rendered rotor subassembly" loading="lazy" decoding="async"></a><figcaption><strong>Rotor subassembly</strong><span class="photo-context">Propeller blades and bevel-gear drive modeled as a separate subassembly.</span></figcaption></figure>
-                <figure><a class="training-photo" href="assets/media/aircraft-render.webp"><img src="assets/media/aircraft-render.webp" width="960" height="530" alt="Rendered aircraft assembly with radial engine and propeller" loading="lazy" decoding="async"></a><figcaption><strong>Aircraft assembly</strong><span class="photo-context">The radial engine integrated into the aircraft body with the propeller rotor.</span></figcaption></figure>
-                <figure><a class="training-photo" href="assets/radial-engine.webp"><img src="assets/radial-engine.webp" width="323" height="376" alt="Original SolidWorks radial engine subassembly" loading="lazy" decoding="async"></a><figcaption><strong>SolidWorks model</strong><span class="photo-context">Radial engine on its mounting frame.</span></figcaption></figure>
-              </div></div></details>
-            </div>
+          <p class="pj-media-caption">Engine &amp; rotor CAD · 4 views</p>
+        </div>
+        <div class="pj-body">
+          <p class="pj-card-eyebrow">ME-260 · Team project</p>
+          <h3 class="pj-card-title" id="radial-engine-project">Six-Cylinder Radial Engine and Aircraft Assembly</h3>
+          <p class="pj-card-desc">I modeled the pistons, connecting rods, crankshaft, and rotor in SolidWorks, then helped bring those parts together into subassemblies for the six-cylinder radial engine.</p>
+          <dl class="pj-stats">
+            <div><dt>Components</dt><dd><span class="pj-count" data-count="36">36</span></dd></div>
+            <div><dt>Subassemblies</dt><dd><span class="pj-count" data-count="4">4</span></dd></div>
+          </dl>
+          <ul aria-label="Tools and skills" class="pj-tags"><li>SolidWorks</li><li>3D part modeling</li><li>Assembly design</li><li>Motion study</li></ul>
+          <div class="pj-actions">
+            <a class="pj-btn" href="https://github.com/mahinmun2002/six-cylinder-radial-engine-solidworks/blob/main/6%20Cylinder%20Radial%20Engine%20Plane.zip" target="_blank" rel="noopener noreferrer">CAD files on GitHub ↗</a>
+            <button type="button" hidden class="pj-btn gallery-trigger" data-gallery aria-haspopup="dialog">View renders</button>
+            <details class="gallery-fallback"><summary>View renders</summary><div class="training-photos"><div class="training-grid">
+              <figure><a class="training-photo" href="assets/media/radial-engine-render.webp"><img src="assets/media/radial-engine-render.webp" width="720" height="654" alt="Rendered six-cylinder radial engine on its mounting frame" loading="lazy" decoding="async"></a><figcaption><strong>Radial engine subassembly</strong><span class="photo-context">Six cylinders around a common crankcase, mounted on a bearing support.</span></figcaption></figure>
+              <figure><a class="training-photo" href="assets/media/rotor-render.webp"><img src="assets/media/rotor-render.webp" alt="Rendered rotor subassembly" loading="lazy" decoding="async"></a><figcaption><strong>Rotor subassembly</strong><span class="photo-context">Propeller blades and bevel-gear drive modeled as a separate subassembly.</span></figcaption></figure>
+              <figure><a class="training-photo" href="assets/media/aircraft-render.webp"><img src="assets/media/aircraft-render.webp" width="960" height="530" alt="Rendered aircraft assembly with radial engine and propeller" loading="lazy" decoding="async"></a><figcaption><strong>Aircraft assembly</strong><span class="photo-context">The radial engine integrated into the aircraft body with the propeller rotor.</span></figcaption></figure>
+              <figure><a class="training-photo" href="assets/radial-engine.webp"><img src="assets/radial-engine.webp" width="323" height="376" alt="Original SolidWorks radial engine subassembly" loading="lazy" decoding="async"></a><figcaption><strong>SolidWorks model</strong><span class="photo-context">Radial engine on its mounting frame.</span></figcaption></figure>
+            </div></div></details>
+            <a class="pj-text-link" href="https://github.com/mahinmun2002/six-cylinder-radial-engine-solidworks/blob/main/Report.pdf" target="_blank" rel="noopener noreferrer">Report ↗</a>
+            <a class="pj-text-link" href="https://youtu.be/nfhkMRqAlxc" target="_blank" rel="noopener noreferrer">Full animation ↗</a>
           </div>
-        </article>
+        </div>
+      </article>
 
-        <article class="project-card reveal">
-          <button type="button" class="project-media project-media-split project-media-flow-split" data-open-gallery aria-label="Open hardware, circuit schematic, and test bench gallery for Arduino-Based Coolant Flow Monitoring">
-            <img class="split-sensor" src="assets/coolant-flow-sensor.jpg" width="768" height="1024" alt="DC12V coolant pump and flow sensor hardware unit" decoding="async">
-            <img class="split-circuit" src="assets/coolant-flow-circuit.jpg" width="878" height="694" alt="Arduino Nano and SS445P Hall-effect sensor circuit schematic" decoding="async">
-            <span class="media-tag mono">Flow hardware &amp; schematic · 3 views</span>
+      <article class="pj-card">
+        <div class="pj-media-wrap">
+          <button type="button" class="pj-media-box" data-open-gallery aria-label="Open hardware, circuit schematic, and test bench gallery for Arduino-Based Coolant Flow Monitoring">
+            <img src="assets/coolant-flow-sensor.jpg" width="768" height="1024" alt="DC12V coolant pump and flow sensor hardware unit" decoding="async">
+            <img src="assets/coolant-flow-circuit.jpg" width="878" height="694" alt="Arduino Nano and SS445P Hall-effect sensor circuit schematic" decoding="async">
           </button>
-          <div class="project-body">
-            <p class="eyebrow mono">Control systems · Team project</p>
-            <h3 id="coolant-flow-project">Arduino-Based Coolant Flow Monitoring</h3>
-            <p>A coolant flow monitor built around a Hall-effect turbine sensor, an OLED readout and a buzzer low-flow alert. I helped interface and calibrate the sensor, using Arduino interrupts to count pulses.</p>
-            <dl class="project-stats">
-              <div><dt>Avg. deviation</dt><dd>&lt;3%</dd></div>
-              <div><dt>Calibration trials</dt><dd>5 × 60 s</dd></div>
-              <div><dt>Pulse constant</dt><dd>8.82</dd></div>
-            </dl>
-            <p class="project-outcome">Variable-pump-speed tests against a 1,000 mL reference jar; a straight inlet tube reduced fluctuations at the sensor.</p>
-            <ul aria-label="Tools and skills" class="skill-tags"><li>Arduino IDE</li><li>Hall-effect sensor</li><li>Flow measurement</li></ul>
-            <div class="project-actions">
-              <a class="project-action primary-action" href="https://github.com/mahinmun2002/arduino-coolant-flow-monitoring" target="_blank" rel="noopener noreferrer">Code ↗</a>
-              <a class="project-action" href="https://github.com/mahinmun2002/arduino-coolant-flow-monitoring/blob/main/project%20report.pdf" target="_blank" rel="noopener noreferrer">Report ↗</a>
-              <a class="project-action" href="https://youtube.com/shorts/AUK-EnCW638" target="_blank" rel="noopener noreferrer">Demo video ↗</a>
-              <button type="button" hidden class="project-action gallery-trigger" data-gallery aria-haspopup="dialog">Circuit &amp; setup</button>
-              <details class="gallery-fallback"><summary>Circuit &amp; setup</summary><div class="training-photos"><div class="training-grid">
-                <figure><a class="training-photo" href="assets/coolant-flow-sensor.jpg"><img src="assets/coolant-flow-sensor.jpg" width="768" height="1024" alt="DC12V coolant pump and flow hardware unit rated up to 10 L/min" loading="lazy" decoding="async"></a><figcaption><strong>Flow pump &amp; sensor unit</strong><span class="photo-context">DC12V coolant pump/flow assembly (8 W, 10 L/min max flow) used in the flow-monitoring loop.</span></figcaption></figure>
-                <figure><a class="training-photo" href="assets/coolant-flow-circuit.jpg"><img src="assets/coolant-flow-circuit.jpg" width="878" height="694" alt="Coolant-flow circuit schematic showing the Arduino Nano, SS445P Hall-effect sensor, OLED display, LED, and buzzer" loading="lazy" decoding="async"></a><figcaption><strong>Circuit &amp; pinout schematic</strong><span class="photo-context">Arduino Nano (U1) interfaced with SS445P Hall-effect sensor (U4), I²C OLED display (U2), status LED, and low-flow buzzer.</span></figcaption></figure>
-                <figure><a class="training-photo" href="assets/coolant-flow-setup.webp"><img src="assets/coolant-flow-setup.webp" width="1100" height="619" alt="Bench test setup of the coolant flow monitor" loading="lazy" decoding="async"></a><figcaption><strong>Bench calibration setup</strong><span class="photo-context">Complete closed-loop tubing, Hall-effect sensor, Arduino controller, and OLED display arrangement.</span></figcaption></figure>
-              </div></div></details>
-            </div>
+          <p class="pj-media-caption">Flow hardware &amp; schematic · 3 views</p>
+        </div>
+        <div class="pj-body">
+          <p class="pj-card-eyebrow">Control systems · Team project</p>
+          <h3 class="pj-card-title" id="coolant-flow-project">Arduino-Based Coolant Flow Monitoring</h3>
+          <p class="pj-card-desc">A coolant flow monitor built around a Hall-effect turbine sensor, an OLED readout and a buzzer alert. I helped interface and calibrate the sensor, using Arduino interrupts to count pulses.</p>
+          <dl class="pj-stats">
+            <div><dt>Avg. deviation vs. 1,000 mL</dt><dd><span class="pj-count" data-count="3" data-prefix="<" data-suffix="%">&lt;3%</span></dd></div>
+            <div><dt>Calibration trials</dt><dd><span class="pj-count" data-count="5" data-suffix=" × 60 s">5 × 60 s</span></dd></div>
+            <div><dt>Calibration factor</dt><dd><span class="pj-count" data-count="8.82" data-decimals="2" data-suffix=" mL/s per pulse">8.82 mL/s per pulse</span></dd></div>
+          </dl>
+          <ul aria-label="Tools and skills" class="pj-tags"><li>Arduino IDE</li><li>Hall-effect sensor</li><li>Flow measurement</li></ul>
+          <div class="pj-actions">
+            <a class="pj-btn" href="https://github.com/mahinmun2002/arduino-coolant-flow-monitoring" target="_blank" rel="noopener noreferrer">Code ↗</a>
+            <button type="button" hidden class="pj-btn gallery-trigger" data-gallery aria-haspopup="dialog">Circuit &amp; setup</button>
+            <details class="gallery-fallback"><summary>Circuit &amp; setup</summary><div class="training-photos"><div class="training-grid">
+              <figure><a class="training-photo" href="assets/coolant-flow-sensor.jpg"><img src="assets/coolant-flow-sensor.jpg" width="768" height="1024" alt="DC12V coolant pump and flow hardware unit rated up to 10 L/min" loading="lazy" decoding="async"></a><figcaption><strong>Flow pump &amp; sensor unit</strong><span class="photo-context">DC12V coolant pump/flow assembly (8 W, 10 L/min max flow) used in the flow-monitoring loop.</span></figcaption></figure>
+              <figure><a class="training-photo" href="assets/coolant-flow-circuit.jpg"><img src="assets/coolant-flow-circuit.jpg" width="878" height="694" alt="Coolant-flow circuit schematic showing the Arduino Nano, SS445P Hall-effect sensor, OLED display, LED, and buzzer" loading="lazy" decoding="async"></a><figcaption><strong>Circuit &amp; pinout schematic</strong><span class="photo-context">Arduino Nano (U1) interfaced with SS445P Hall-effect sensor (U4), I²C OLED display (U2), status LED, and buzzer.</span></figcaption></figure>
+              <figure><a class="training-photo" href="assets/coolant-flow-setup.webp"><img src="assets/coolant-flow-setup.webp" width="1100" height="619" alt="Bench test setup of the coolant flow monitor" loading="lazy" decoding="async"></a><figcaption><strong>Bench calibration setup</strong><span class="photo-context">Complete closed-loop tubing, Hall-effect sensor, Arduino controller, and OLED display arrangement.</span></figcaption></figure>
+            </div></div></details>
+            <a class="pj-text-link" href="https://github.com/mahinmun2002/arduino-coolant-flow-monitoring/blob/main/project%20report.pdf" target="_blank" rel="noopener noreferrer">Report ↗</a>
+            <a class="pj-text-link" href="https://youtube.com/shorts/AUK-EnCW638" target="_blank" rel="noopener noreferrer">Demo video ↗</a>
           </div>
-        </article>
-
-      </div>
+        </div>
+      </article>
     </div>
   </div>
 </section>
 
 <!-- ============ EXPERIENCE ============ -->
-<section aria-labelledby="experience-title" class="section experience-section" id="experience">
-  <div class="shell section-grid">
-    <div class="section-heading">
-      <p class="section-number mono">03</p>
-      <h2 id="experience-title">Experience</h2>
+<section aria-labelledby="experience-title" class="xp-section" id="experience">
+  <div class="xp-shell">
+    <div class="xp-header">
+      <p class="xp-eyebrow">03 · INDUSTRIAL TRAINING</p>
+      <h2 class="xp-title" id="experience-title">Experience</h2>
     </div>
-    <div class="section-content"><ol class="timeline">
-      <li class="reveal">
-        <p class="timeline-date mono">17 May – 4 Jun 2026</p>
-        <article class="experience">
-          <div>
-            <h3 class="company">Bangladesh Industrial Technical Assistance Centre (BITAC)</h3>
-            <p id="bitac-training" class="experience-role">Industrial Attachment Trainee</p>
-            <p class="training-summary">Completed all 11 working days of the Industrial Attachment Training Programme, with practical exposure to machining, dimensional inspection, and industrial automation.</p>
+
+    <ol class="xp-list">
+      <li class="xp-row xp-row--blue">
+        <div class="xp-details">
+          <div class="xp-meta">
+            <span>BITAC</span>
+            <span>·</span>
+            <span>17 May – 4 Jun 2026</span>
           </div>
-          <ul class="experience-points">
-            <li>Documented shop-floor practices in machining, welding, heat treatment, and dimensional inspection.</li>
-            <li>Reviewed a sample CNC program to identify rapid positioning (G00) and linear cutting (G01).</li>
+          <h3 class="xp-company" id="bitac-training">Bangladesh Industrial Technical Assistance Centre (BITAC)</h3>
+          <p class="xp-role">Industrial Attachment Trainee</p>
+          <p class="xp-summary">An 11-day attachment connecting machining, precision inspection and industrial automation on the shop floor.</p>
+          <ul class="xp-bullets">
+            <li>Observed conventional turning, CNC milling and wire-cut EDM</li>
+            <li>Studied dimensional inspection with a coordinate measuring machine</li>
+            <li>Followed PLC control from input signals to pneumatic actuators</li>
           </ul>
-          <details class="experience-details"><summary>More training details<span class="details-indicator" aria-hidden="true"></span></summary>
-            <dl class="training-topics">
-              <div><dt>Machining and inspection</dt><dd>Observed conventional turning, CNC milling, and wire-cut electrical discharge machining. Reviewed how a coordinate measuring machine checks part dimensions and how G00 rapid positioning differs from G01 linear cutting in a CNC program.</dd></div>
-              <div><dt>Production planning</dt><dd>Studied how the shop reviews whether a job is feasible, estimates labor and machine time, and uses those estimates to plan work orders and schedules.</dd></div>
-              <div><dt>Industrial automation</dt><dd>Followed the signal path from PLC inputs through ladder logic to pneumatic actuators on the training bench. The setup showed how a control program turns sensor inputs into machine actions.</dd></div>
-            </dl></details>
-          <ul aria-label="Tools and skills" class="skill-tags"><li>CNC machining</li><li>Production planning</li><li>PLC automation</li></ul>
-          <div class="inline-actions experience-actions"><button type="button" hidden class="gallery-trigger" data-gallery aria-haspopup="dialog" aria-label="View photos · BITAC">View photos</button><details class="gallery-fallback"><summary>View photos</summary><div class="training-photos">
-            <div class="training-grid">
-              <figure><a class="training-photo" href="assets/industrial-experience/bitac-cnc-machining-center-full.webp" aria-label="Enlarge CNC machining centre"><img src="assets/industrial-experience/bitac-cnc-machining-center-preview.webp" width="460" height="384" alt="Enclosed vertical machining centre with its control panel" loading="lazy" decoding="async"></a><figcaption><strong>CNC machining centre</strong><span class="photo-context">Haas VF-4 vertical machining centre with an enclosed work area for programmed milling.</span></figcaption></figure>
-              <figure><a class="training-photo" href="assets/industrial-experience/bitac-wire-cut-edm-full.webp" aria-label="Enlarge CNC wire-cut EDM"><img src="assets/industrial-experience/bitac-wire-cut-edm-preview.webp" width="244" height="203" alt="Wire-cut electrical discharge machine and operator controls" loading="lazy" decoding="async"></a><figcaption><strong>CNC wire-cut EDM</strong><span class="photo-context">CHMER G64F wire-cut machine for producing die and punch profiles through electrical discharge machining.</span></figcaption></figure>
-              <figure><a class="training-photo" href="assets/industrial-experience/bitac-coordinate-measuring-machine-full.webp" aria-label="Enlarge Coordinate measuring machine"><img src="assets/industrial-experience/bitac-coordinate-measuring-machine-preview.webp" width="460" height="383" alt="Coordinate measuring machine with a vertical probe above the inspection table" loading="lazy" decoding="async"></a><figcaption><strong>Coordinate measuring machine</strong><span class="photo-context">Mitutoyo bridge-type measuring machine with a probe for checking part dimensions.</span></figcaption></figure>
-              <figure><a class="training-photo" href="assets/industrial-experience/bitac-plc-training-bench-full.webp" aria-label="Enlarge PLC training bench"><img src="assets/industrial-experience/bitac-plc-training-bench-preview.webp" width="293" height="244" alt="Training bench with control modules and pneumatic tubing" loading="lazy" decoding="async"></a><figcaption><strong>PLC training bench</strong><span class="photo-context">Control modules, pneumatic tubing and actuators arranged for automation and electro-pneumatic training.</span></figcaption></figure>
-              <figure><a class="training-photo" href="assets/industrial-experience/bitac-plc-pneumatic-presentation-full.webp" aria-label="Enlarge PLC-controlled pneumatic system presentation"><img src="assets/industrial-experience/bitac-plc-pneumatic-presentation-preview.webp" width="720" height="480" alt="Presenter beside a projected sequence flowchart for a PLC-controlled pneumatic system in a BITAC training room" loading="lazy" decoding="async"></a><figcaption><strong>PLC-controlled pneumatic system presentation</strong><span class="photo-context">Sequence flowchart covering PLC input, control logic, a solenoid valve, an actuator and sensor feedback.</span></figcaption></figure>
-              <figure><a class="training-photo" href="assets/industrial-experience/bitac-conventional-lathe-full.webp" aria-label="Enlarge Conventional lathe"><img src="assets/industrial-experience/bitac-conventional-lathe-preview.webp" width="295" height="246" alt="Green manual lathe with its bed, chuck and carriage" loading="lazy" decoding="async"></a><figcaption><strong>Conventional lathe</strong><span class="photo-context">Manual lathe with a chuck, carriage and tailstock for turning cylindrical workpieces.</span></figcaption></figure>
-              <figure><a class="training-photo" href="assets/industrial-experience/bitac-mitsubishi-robot-full.webp" aria-label="Enlarge Mitsubishi 5-DOF training robot"><img src="assets/industrial-experience/bitac-mitsubishi-robot-preview.webp" width="460" height="383" alt="Robotic arm inside an enclosed industrial training cell" loading="lazy" decoding="async"></a><figcaption><strong>Mitsubishi 5-DOF training robot</strong><span class="photo-context">Articulated robot in an enclosed training cell for learning programmed motion and automated handling.</span></figcaption></figure>
-              <figure><a class="training-photo" href="assets/industrial-experience/bitac-training-group-full.webp" aria-label="Enlarge BITAC attachment group"><img src="assets/industrial-experience/bitac-training-group-preview.webp" width="460" height="261" alt="Industrial attachment participants gathered for a group photograph" loading="lazy" decoding="async"></a><figcaption><strong>BITAC attachment group</strong><span class="photo-context">Industrial attachment participants photographed together in a BITAC training room.</span></figcaption></figure>
-            </div>
-          </div></details><a class="certificate-link" href="assets/certificates/bitac.pdf" target="_blank" rel="noopener noreferrer">Certificate (PDF) ↗</a></div>
-        </article>
+          <a class="xp-cert-btn" href="assets/certificates/bitac.pdf" target="_blank" rel="noopener noreferrer">Certificate (PDF) ↗</a>
+        </div>
+        <div class="xp-photos">
+          <figure class="xp-photo-card">
+            <a class="xp-photo-link" data-zoom href="assets/industrial-experience/bitac-cnc-machining-center-full.webp" aria-label="Enlarge CNC machining centre">
+              <img src="assets/industrial-experience/bitac-cnc-machining-center-preview.webp" width="460" height="384" alt="Enclosed vertical CNC machining centre with its control panel" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>CNC machining centre</strong><span class="xp-photo-context">Haas VF-4 vertical machining centre for programmed milling.</span></figcaption>
+          </figure>
+          <figure class="xp-photo-card">
+            <a class="xp-photo-link" data-zoom href="assets/industrial-experience/bitac-coordinate-measuring-machine-full.webp" aria-label="Enlarge Coordinate measuring machine">
+              <img src="assets/industrial-experience/bitac-coordinate-measuring-machine-preview.webp" width="460" height="383" alt="Coordinate measuring machine with a vertical probe above the inspection table" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>CMM</strong><span class="xp-photo-context">Mitutoyo bridge-type coordinate measuring machine for part inspection.</span></figcaption>
+          </figure>
+          <figure class="xp-photo-card">
+            <a class="xp-photo-link" data-zoom href="assets/industrial-experience/bitac-plc-training-bench-full.webp" aria-label="Enlarge PLC training bench">
+              <img src="assets/industrial-experience/bitac-plc-training-bench-preview.webp" width="293" height="244" alt="PLC training bench with control modules and pneumatic tubing" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>PLC training bench</strong><span class="xp-photo-context">Control modules, pneumatic tubing and actuators for electro-pneumatic automation.</span></figcaption>
+          </figure>
+        </div>
       </li>
-      <li class="reveal">
-        <p class="timeline-date mono">13 May – 2 Jun 2025</p>
-        <article class="experience">
-          <div>
-            <h3 class="company">Energypac Engineering Limited</h3>
-            <p id="energypac-training" class="experience-role">Mechanical Engineering Intern</p>
-            <p class="training-summary">Completed a factory internship covering transformer manufacturing and testing, along with switchgear and electrical protection equipment.</p>
+
+      <li class="xp-row xp-row--amber">
+        <div class="xp-details">
+          <div class="xp-meta">
+            <span>Energypac Engineering Limited</span>
+            <span>·</span>
+            <span>13 May – 2 Jun 2025</span>
           </div>
-          <ul class="experience-points">
-            <li>Followed the transformer production process from winding to core and coil assembly, inspection, and testing.</li>
-            <li>Gained practical exposure to power, distribution, instrument, and cast-resin transformers.</li>
+          <h3 class="xp-company" id="energypac-training">Energypac Engineering Limited</h3>
+          <p class="xp-role">Mechanical Engineering Intern</p>
+          <p class="xp-summary">A factory internship following transformers from coil winding through assembly, inspection and testing.</p>
+          <ul class="xp-bullets">
+            <li>Followed coil winding and core-and-coil assembly</li>
+            <li>Explored power, distribution, instrument and cast-resin transformers</li>
+            <li>Studied switchgear, isolators and circuit breakers in protection</li>
           </ul>
-          <details class="experience-details"><summary>More training details<span class="details-indicator" aria-hidden="true"></span></summary>
-            <dl class="training-topics">
-              <div><dt>Transformer manufacturing</dt><dd>Followed the sequence from coil winding to core and coil assembly. The factory training introduced power, distribution, instrument, and cast-resin transformers.</dd></div>
-              <div><dt>Inspection and testing</dt><dd>Observed inspection and testing as part of the transformer production process. This showed how checks follow assembly before equipment leaves the production line.</dd></div>
-              <div><dt>Switchgear and protection</dt><dd>Reviewed the roles of switchgear, isolators, and circuit breakers. In particular, I learned how isolators separate equipment for maintenance and how breakers interrupt fault currents.</dd></div>
-            </dl></details>
-          <ul aria-label="Tools and skills" class="skill-tags"><li>Transformer testing</li><li>Quality inspection</li><li>Technical documentation</li></ul>
-          <div class="inline-actions experience-actions"><button type="button" hidden class="gallery-trigger" data-gallery aria-haspopup="dialog" aria-label="View photos · Energypac Engineering Limited">View photos</button><details class="gallery-fallback"><summary>View photos</summary><div class="training-photos">
-            <div class="training-grid">
-              <figure><a class="training-photo" href="assets/industrial-experience/energypac-winding-station-full.webp" aria-label="Enlarge Transformer winding station"><img src="assets/industrial-experience/energypac-winding-station-preview.webp" width="430" height="430" alt="Horizontal winding assembly mounted on workshop equipment" loading="lazy" decoding="async"></a><figcaption><strong>Transformer winding station</strong><span class="photo-context">Horizontal cylindrical winding setup with insulating spacers and end supports, at the winding stage before core-and-coil assembly.</span></figcaption></figure>
-              <figure><a class="training-photo" href="assets/industrial-experience/energypac-active-part-full.webp" aria-label="Enlarge Transformer core and coil assembly"><img src="assets/industrial-experience/energypac-active-part-preview.webp" width="460" height="383" alt="Three coils mounted in the transformer core and frame" loading="lazy" decoding="async"></a><figcaption><strong>Transformer core and coil assembly</strong><span class="photo-context">Three winding columns secured within a common core-and-frame assembly: the transformer's active part, before tank enclosure.</span></figcaption></figure>
-              <figure><a class="training-photo" href="assets/industrial-experience/energypac-shop-floor-full.webp" aria-label="Enlarge Transformer shop floor"><img src="assets/industrial-experience/energypac-shop-floor-preview.webp" width="460" height="383" alt="Large circular components beside a marked workshop aisle" loading="lazy" decoding="async"></a><figcaption><strong>Transformer shop floor</strong><span class="photo-context">Cylindrical winding components and insulating rings at intermediate manufacturing stages.</span></figcaption></figure>
-              <figure><a class="training-photo" href="assets/industrial-experience/energypac-winding-assemblies-full.webp" aria-label="Enlarge Transformer winding assemblies"><img src="assets/industrial-experience/energypac-winding-assemblies-preview.webp" width="430" height="430" alt="Two upright winding assemblies on a yellow platform" loading="lazy" decoding="async"></a><figcaption><strong>Transformer winding assemblies</strong><span class="photo-context">Two upright winding assemblies with axial insulating supports and projecting leads, awaiting further assembly.</span></figcaption></figure>
-              <figure><a class="training-photo" href="assets/industrial-experience/energypac-factory-entrance-full.webp" aria-label="Enlarge Energypac factory entrance"><img src="assets/industrial-experience/energypac-factory-entrance-preview.webp" width="460" height="383" alt="Intern standing in front of the blue Energypac factory gate" loading="lazy" decoding="async"></a><figcaption><strong>Energypac factory entrance</strong><span class="photo-context">Factory entrance photographed during my internship at Energypac Engineering Limited.</span></figcaption></figure>
-            </div>
-          </div></details><a class="certificate-link" href="assets/certificates/energypac.pdf" target="_blank" rel="noopener noreferrer">Certificate (PDF) ↗</a></div>
-        </article>
+          <a class="xp-cert-btn" href="assets/certificates/energypac.pdf" target="_blank" rel="noopener noreferrer">Certificate (PDF) ↗</a>
+        </div>
+        <div class="xp-photos">
+          <figure class="xp-photo-card">
+            <a class="xp-photo-link" data-zoom href="assets/industrial-experience/energypac-winding-station-full.webp" aria-label="Enlarge Transformer winding station">
+              <img src="assets/industrial-experience/energypac-winding-station-preview.webp" width="430" height="430" alt="Horizontal transformer winding station mounted on workshop equipment" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>Winding station</strong><span class="xp-photo-context">Horizontal cylindrical winding setup with insulating spacers and end supports.</span></figcaption>
+          </figure>
+          <figure class="xp-photo-card">
+            <a class="xp-photo-link" data-zoom href="assets/industrial-experience/energypac-active-part-full.webp" aria-label="Enlarge Transformer core and coil assembly">
+              <img src="assets/industrial-experience/energypac-active-part-preview.webp" width="460" height="383" alt="Three coils mounted in the transformer core and frame assembly" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>Core and coil assembly</strong><span class="xp-photo-context">Three winding columns secured within a common core-and-frame assembly.</span></figcaption>
+          </figure>
+          <figure class="xp-photo-card">
+            <a class="xp-photo-link" data-zoom href="assets/industrial-experience/energypac-shop-floor-full.webp" aria-label="Enlarge Transformer shop floor">
+              <img src="assets/industrial-experience/energypac-shop-floor-preview.webp" width="460" height="383" alt="Transformer shop floor with large circular winding components" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>Shop floor</strong><span class="xp-photo-context">Cylindrical winding components and insulating rings at intermediate manufacturing stages.</span></figcaption>
+          </figure>
+        </div>
       </li>
-    </ol></div>
+    </ol>
   </div>
 </section>
 
 <!-- ============ SKILLS ============ -->
-<section aria-labelledby="technical-skills-title" class="section skills-section" id="skills">
-  <div class="shell section-grid">
-    <div class="section-heading">
-      <p class="section-number mono">04</p>
-      <h2 id="technical-skills-title">Skills</h2>
-      <p class="section-intro">Core competencies across numerical simulation, mechanical design, instrumentation, and industrial manufacturing.</p>
+<section aria-labelledby="technical-skills-title" class="sk-section" id="skills">
+  <div class="sk-shell">
+    <div class="sk-header">
+      <p class="sk-eyebrow">04 · TECHNICAL CAPABILITIES</p>
+      <h2 class="sk-title" id="technical-skills-title">Skills</h2>
+      <p class="sk-intro">Mechanical engineering with a focus on CFD and machine learning. Relevant coursework: Fluid Mechanics, Heat Transfer, Thermodynamics, Numerical Analysis, Control Systems.</p>
     </div>
-    <div class="section-content"><div class="skills">
-      <article class="skill-card reveal">
-        <p class="skill-index mono"><span>01</span> · Core Research</p>
-        <h3>Computational Fluid Dynamics &amp; Thermal Modeling</h3>
-        <p>Steady and transient finite-volume simulations in ANSYS Fluent—covering <a href="#pcm-melting-paper">phase-change thermal storage</a>, conjugate heat transfer, <a href="#coronary-flow-paper">non-Newtonian pulsatile hemodynamics</a>, mesh-independence verification, and benchmark validation.</p>
-        <ul class="skill-tags"><li>ANSYS Fluent</li><li>Finite-Volume CFD</li><li>Conjugate Heat Transfer</li><li>Multiphase / PCM</li><li>Model Validation</li></ul>
+
+    <div class="sk-workflow" aria-label="Engineering workflow">
+      <div class="sk-step sk-step--cyan"><strong>Simulate</strong><span>ANSYS Fluent</span></div>
+      <svg class="sk-connector" viewBox="0 0 34 16" aria-hidden="true"><line x1="2" y1="8" x2="32" y2="8"/></svg>
+      <div class="sk-step sk-step--purple"><strong>Learn</strong><span>ML surrogates</span></div>
+      <svg class="sk-connector" viewBox="0 0 34 16" aria-hidden="true"><line x1="2" y1="8" x2="32" y2="8"/></svg>
+      <div class="sk-step sk-step--amber"><strong>Build</strong><span>CAD and sensors</span></div>
+      <svg class="sk-connector" viewBox="0 0 34 16" aria-hidden="true"><line x1="2" y1="8" x2="32" y2="8"/></svg>
+      <div class="sk-step sk-step--green"><strong>Communicate</strong><span>Papers and plots</span></div>
+    </div>
+
+    <div class="sk-grid">
+      <article class="sk-card sk-card--full sk-card--cyan">
+        <svg class="sk-streamline" viewBox="0 0 190 78" aria-hidden="true">
+          <path d="M4,14 C58,14 75,8 95,8 C115,8 132,14 186,14"/>
+          <path d="M4,26 C52,26 68,16 95,16 C122,16 138,26 186,26"/>
+          <path d="M4,52 C52,52 68,62 95,62 C122,62 138,52 186,52"/>
+          <path d="M4,64 C58,64 75,70 95,70 C115,70 132,64 186,64"/>
+          <circle cx="95" cy="39" r="12"/>
+        </svg>
+        <h3 class="sk-card-title">CFD &amp; Heat Transfer</h3>
+        <p class="sk-card-sub">Core research skill, applied in thermal energy storage and blood flow studies.</p>
+        <div class="sk-group">
+          <p class="sk-group-label">Software and methods</p>
+          <ul class="sk-tags">
+            <li class="sk-tag sk-tag--highlight">ANSYS Fluent</li>
+            <li class="sk-tag">Finite-volume method</li>
+            <li class="sk-tag">Steady and transient flow</li>
+            <li class="sk-tag">Mesh independence</li>
+            <li class="sk-tag">Benchmark validation</li>
+          </ul>
+        </div>
+        <div class="sk-group">
+          <p class="sk-group-label">Physics</p>
+          <ul class="sk-tags">
+            <li class="sk-tag">PCM melting and solidification</li>
+            <li class="sk-tag">Conjugate heat transfer</li>
+            <li class="sk-tag">Non-Newtonian pulsatile flow</li>
+            <li class="sk-tag">Hemodynamics</li>
+          </ul>
+        </div>
       </article>
-      <article class="skill-card reveal">
-        <p class="skill-index mono"><span>02</span> · Data &amp; Computation</p>
-        <h3>Surrogate Modeling &amp; Numerical Analysis</h3>
-        <p>Data-driven CFD surrogate modeling and numerical computing in Python and MATLAB—feature engineering, k-fold cross-validation, hyperparameter tuning, and ensemble regression (XGBoost, Random Forest, ANN) for rapid performance prediction.</p>
-        <ul class="skill-tags"><li>Python</li><li>MATLAB</li><li>scikit-learn</li><li>XGBoost &amp; ANN</li><li>Numerical Analysis</li></ul>
+
+      <article class="sk-card sk-card--purple">
+        <h3 class="sk-card-title">Machine Learning &amp; Data</h3>
+        <p class="sk-card-sub">Surrogate models that predict CFD results.</p>
+        <div class="sk-group">
+          <p class="sk-group-label">Programming</p>
+          <ul class="sk-tags">
+            <li class="sk-tag">Python</li>
+            <li class="sk-tag">MATLAB</li>
+          </ul>
+        </div>
+        <div class="sk-group">
+          <p class="sk-group-label">Modeling</p>
+          <ul class="sk-tags">
+            <li class="sk-tag">XGBoost</li>
+            <li class="sk-tag">Random Forest</li>
+            <li class="sk-tag">ANN</li>
+            <li class="sk-tag">scikit-learn</li>
+            <li class="sk-tag">Cross-validation</li>
+            <li class="sk-tag">Hyperparameter tuning</li>
+          </ul>
+        </div>
       </article>
-      <article class="skill-card reveal">
-        <p class="skill-index mono"><span>03</span> · Mechanical Design</p>
-        <h3>Parametric 3D CAD &amp; Assembly Engineering</h3>
-        <p>3D component modeling, multi-level subassembly integration, kinematic motion simulation, and design-for-manufacturing (DFM) workflows in SolidWorks—applied to the 36-part <a href="#radial-engine-project">six-cylinder radial engine</a> and heat-exchanger geometries.</p>
-        <ul class="skill-tags"><li>SolidWorks</li><li>Parametric 3D CAD</li><li>Multi-body Assembly</li><li>Motion Study</li><li>DFM Principles</li></ul>
+
+      <article class="sk-card sk-card--amber">
+        <h3 class="sk-card-title">Design &amp; Instrumentation</h3>
+        <p class="sk-card-sub">From 3D models to working sensor hardware.</p>
+        <div class="sk-group">
+          <p class="sk-group-label">CAD</p>
+          <ul class="sk-tags">
+            <li class="sk-tag">SolidWorks</li>
+            <li class="sk-tag">Assembly design</li>
+            <li class="sk-tag">Motion study</li>
+          </ul>
+        </div>
+        <div class="sk-group">
+          <p class="sk-group-label">Electronics</p>
+          <ul class="sk-tags">
+            <li class="sk-tag">Arduino (C/C++)</li>
+            <li class="sk-tag">Hall-effect sensors</li>
+            <li class="sk-tag">Sensor calibration</li>
+          </ul>
+        </div>
       </article>
-      <article class="skill-card reveal">
-        <p class="skill-index mono"><span>04</span> · Mechatronics &amp; Control</p>
-        <h3>Embedded Instrumentation &amp; Automation</h3>
-        <p>Microcontroller firmware in C / Arduino for hardware-interrupt pulse acquisition, volumetric sensor calibration (&lt;3% deviation in the <a href="#coolant-flow-project">coolant flow monitor</a>), real-time I²C telemetry, and electro-pneumatic PLC control fundamentals.</p>
-        <ul class="skill-tags"><li>C / Arduino</li><li>Sensor Calibration</li><li>Data Acquisition</li><li>PLC &amp; Electro-Pneumatics</li><li>Control Systems</li></ul>
+
+      <article class="sk-card sk-card--green">
+        <h3 class="sk-card-title">Research Communication</h3>
+        <p class="sk-card-sub">Preparing results for journals and reports.</p>
+        <div class="sk-group">
+          <p class="sk-group-label">Tools</p>
+          <ul class="sk-tags">
+            <li class="sk-tag">Scientific writing</li>
+            <li class="sk-tag">CFD post-processing</li>
+            <li class="sk-tag">Matplotlib</li>
+            <li class="sk-tag">Seaborn</li>
+            <li class="sk-tag">Excel</li>
+            <li class="sk-tag">Git and GitHub</li>
+          </ul>
+        </div>
       </article>
-      <article class="skill-card reveal">
-        <p class="skill-index mono"><span>05</span> · Industry &amp; Operations</p>
-        <h3>Manufacturing Processes, Metrology &amp; QA</h3>
-        <p>Shop-floor and factory training at <a href="#bitac-training">BITAC</a> and <a href="#energypac-training">Energypac</a>—spanning CNC milling (G-code), wire-cut EDM, CMM dimensional inspection, production planning, and power/distribution transformer assembly and testing.</p>
-        <ul class="skill-tags"><li>CNC &amp; Wire-Cut EDM</li><li>CMM Metrology</li><li>Transformer Testing</li><li>Quality Assurance</li><li>Production Planning</li></ul>
+
+      <article class="sk-card sk-card--grey">
+        <h3 class="sk-card-title">Industrial Exposure</h3>
+        <p class="sk-card-sub">Observed and studied during BITAC and Energypac training.</p>
+        <div class="sk-group">
+          <p class="sk-group-label">Areas</p>
+          <ul class="sk-tags">
+            <li class="sk-tag">CNC and wire-cut EDM</li>
+            <li class="sk-tag">CMM inspection</li>
+            <li class="sk-tag">PLC and pneumatics</li>
+            <li class="sk-tag">Transformer manufacturing</li>
+          </ul>
+        </div>
       </article>
-      <article class="skill-card reveal">
-        <p class="skill-index mono"><span>06</span> · Technical Communication</p>
-        <h3>Peer-Reviewed Authorship &amp; Visualization</h3>
-        <p>End-to-end scientific manuscript preparation for Q1 journals—flow-field post-processing, publication-grade data visualization (Matplotlib, Seaborn), structured engineering reports, spreadsheet analytics, and Git version control.</p>
-        <ul class="skill-tags"><li>Q1 Journal Authorship</li><li>CFD Post-Processing</li><li>Matplotlib &amp; Seaborn</li><li>Microsoft Excel</li><li>Git &amp; GitHub</li></ul>
-      </article>
-    </div></div>
+    </div>
   </div>
 </section>
 

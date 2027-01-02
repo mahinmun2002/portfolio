@@ -442,4 +442,51 @@
       }
     }
   }
+
+  // Project stat count-up (runs once over 2s, respects prefers-reduced-motion)
+  const countEls = Array.from(document.querySelectorAll('.pj-count[data-count]'));
+  if (countEls.length && !prefersReducedMotion) {
+    const animateCounts = () => {
+      const duration = 2000;
+      const start = performance.now();
+      const targets = countEls.map((el) => ({
+        el,
+        end: Number(el.dataset.count),
+        decimals: Number(el.dataset.decimals || 0),
+        prefix: el.dataset.prefix || '',
+        suffix: el.dataset.suffix || '',
+      }));
+
+      const tick = (now) => {
+        const progress = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        targets.forEach(({ el, end, decimals, prefix, suffix }) => {
+          const val = (end * eased).toFixed(decimals);
+          el.textContent = `${prefix}${val}${suffix}`;
+        });
+        if (progress < 1) requestAnimationFrame(tick);
+        else {
+          targets.forEach(({ el, end, decimals, prefix, suffix }) => {
+            el.textContent = `${prefix}${end.toFixed(decimals)}${suffix}`;
+          });
+        }
+      };
+      requestAnimationFrame(tick);
+    };
+
+    if ('IntersectionObserver' in window) {
+      let ran = false;
+      const observer = new IntersectionObserver((entries) => {
+        if (!ran && entries.some((entry) => entry.isIntersecting)) {
+          ran = true;
+          observer.disconnect();
+          animateCounts();
+        }
+      }, { threshold: 0.2 });
+      const projectsSection = document.getElementById('projects');
+      if (projectsSection) observer.observe(projectsSection);
+    } else {
+      animateCounts();
+    }
+  }
 })();
