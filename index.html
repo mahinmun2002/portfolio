@@ -11,6 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
 <link href="styles.css" rel="stylesheet">
+<link href="assets/research-explorer.css" rel="stylesheet">
 <script>
 document.documentElement.classList.add('js');
 try {
@@ -118,6 +119,12 @@ try {
     <div class="section-content">
       <div class="paper-grid" id="publications">
         <h3 class="subheading mono">Peer-reviewed publications</h3>
+<div class="research-explorer" id="research-explorer" hidden><section class="stage" id="rx-stage" aria-label="Featured publication">
+<figure class="figure"><button class="figure-frame" id="rx-zoom" aria-label="Enlarge original research figure"><span id="rx-art" class="region"><img alt=""></span><span class="zoom">View full figure +</span></button><div class="gallery-top"><span>FIGURE GALLERY · Click image to enlarge</span><div class="gallery-arrows"><button id="rx-prev" aria-label="Previous view">‹</button><span id="rx-figure-count"></span><button id="rx-next" aria-label="Next view">›</button></div></div><div class="gallery-strip" id="rx-gallery-strip" aria-label="Select figure detail"></div><figcaption class="figcaption" id="rx-figcaption"></figcaption></figure>
+<div><div class="meta"><span class="journal" id="rx-journal"></span><a class="badge" id="rx-q1" target="_blank" rel="noopener noreferrer">Q1</a><span class="badge" id="rx-role"></span></div><div class="paperdate" id="rx-date"></div><h4 class="title" id="rx-title"></h2><p class="authors" id="rx-authors"></p><p class="summary" id="rx-summary"></p><button class="replay" id="rx-replay" aria-label="Replay metrics animation">↻ Replay metrics</button><div class="metric-row"><div class="metric"><strong id="rx-metric"></strong><span id="rx-metricLabel"></span></div><div class="metric"><strong id="rx-metric2"></strong><span id="rx-metric2Label"></span></div></div><div class="actions"><a class="btn primary" id="rx-doi" target="_blank" rel="noopener">Read publication</a><a class="btn" id="rx-repo" target="_blank" rel="noopener">Repository</a><button class="btn" id="rx-citation-button">Copy citation</button></div></div>
+</section>
+<div class="filmstrip" role="tablist" aria-label="Select a publication" id="rx-filmstrip"></div>
+<section class="details"><div class="tabbar" role="tablist" aria-label="Publication information" id="rx-tabs"><button class="tab" id="rx-tab-overview" role="tab" aria-selected="true" data-tab="overview" aria-controls="rx-panel">Overview</button><button class="tab" id="rx-tab-methods" role="tab" aria-selected="false" data-tab="methods" aria-controls="rx-panel">Methods</button><button class="tab" id="rx-tab-findings" role="tab" aria-selected="false" data-tab="findings" aria-controls="rx-panel">Findings</button><button class="tab" id="rx-tab-cite" role="tab" aria-selected="false" data-tab="cite" aria-controls="rx-panel">Citation &amp; BibTeX</button></div><div class="detail-layout" id="rx-panel" role="tabpanel" aria-labelledby="rx-tab-overview"><div id="rx-detail"></div><div class="chart" id="rx-chart"></div></div></section><dialog id="rx-viewer" aria-label="Full-size original research figure"><div class="dialog-head"><strong id="rx-bigtitle"></strong><button type="button" class="smallbutton" id="rx-close">Close ×</button></div><div class="light-stage"><img id="rx-big" alt=""></div><p class="caption" id="rx-bigcaption"></p></dialog><div class="toast" id="rx-toast" role="status" aria-live="polite"></div></div>
 
         <article class="paper featured-paper reveal" data-published-paper data-first-author>
           <figure class="paper-figure">
@@ -573,6 +580,7 @@ try {
   <div class="lightbox-thumbnails" aria-label="Gallery photos"></div>
 </dialog>
 <script src="assets/industrial-experience/gallery.js" defer></script>
+<script src="assets/research-explorer.js" defer></script>
 <script src="assets/portfolio-highlights.js" defer></script>
 <script src="assets/main.js" defer></script>
 </body>

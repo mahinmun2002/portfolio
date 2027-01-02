@@ -20,3 +20,12 @@ Open `index.html` directly in a browser, or serve locally with Node/Python:
 ```bash
 npx serve .
 ```
+
+## Research Explorer update
+
+- Integrated three switchable Q1 publications within the main Research section; the original static paper list remains a no-JavaScript fallback.
+- Added 22 original supplied research figures (plus two existing graphical abstracts), with thumbnail navigation and a keyboard-accessible full-figure dialog.
+- Added viewport-triggered animated research metrics, a replay control, Methods/Findings with source references, and Citation/BibTeX actions. The site-wide theme controls both the existing portfolio and Research Explorer.
+- Note: Paper 2 Figure 7 displays a 70:30 ML split; the manuscript text reports 80:20. The figure caption flags the discrepancy without altering the source image.
+
+To publish on GitHub Pages, extract this archive and commit all contents (including `assets/research-figures/`) to the existing site root. Keep the full folder structure.
