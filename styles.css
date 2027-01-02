@@ -1,4 +1,4 @@
-:root {
+﻿:root {
   color-scheme: dark;
   --bg: #070c18;
   --surface: #0d1526;
@@ -20,7 +20,8 @@
   --stage-bg: #060a14;
   --shadow: 0 16px 40px rgba(2, 6, 16, 0.45);
   --serif: "Instrument Serif", Georgia, serif;
-  --sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --display: "Space Grotesk", "Inter", system-ui, -apple-system, sans-serif;
+  --sans: "Inter", system-ui, -apple-system, sans-serif;
   --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
   font-family: var(--sans);
   color: var(--text);
@@ -821,7 +822,7 @@ summary {
   line-height: 1;
 }
 .details-indicator::before { content: "+"; }
-details[open] > summary .details-indicator::before { content: "−"; }
+details[open] > summary .details-indicator::before { content: "âˆ’"; }
 
 .detail-content {
   display: grid;
@@ -1513,7 +1514,7 @@ body:has(.lightbox[open]) { overflow: hidden; }
   .js .reveal { opacity: 1; transform: none; }
 }
 /* ===========================================================
-   Engineering Blueprint × CFD — editorial design layer
+   Engineering Blueprint Ã— CFD â€” editorial design layer
    Existing semantic structure, assets and interaction hooks retained.
    =========================================================== */
 :root {
@@ -1562,7 +1563,7 @@ body { font-size: 16px; line-height: 1.65; background-size: 40px 40px; transitio
 ::selection { background: var(--accent); color: var(--accent-ink); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .shell { width: min(1680px, calc(100% - 64px)); }
-h1,h2,h3,h4 { font-family: var(--sans); font-weight: 650; letter-spacing: -.032em; }
+h1,h2,h3,h4 { font-family: var(--display); font-weight: 700; letter-spacing: -.025em; }
 p { max-width: var(--measure); }
 a { transition: color 160ms ease,background-color 160ms ease,border-color 160ms ease; }
 .header { backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
