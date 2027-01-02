@@ -461,50 +461,82 @@
     }
   }
 
-  // Project stat count-up (runs once over 2s, respects prefers-reduced-motion)
-  const countEls = Array.from(document.querySelectorAll('.pj-count[data-count]'));
-  if (countEls.length && !prefersReducedMotion) {
-    const animateCounts = () => {
-      const duration = 2000;
-      const start = performance.now();
-      const targets = countEls.map((el) => ({
-        el,
-        end: Number(el.dataset.count),
-        decimals: Number(el.dataset.decimals || 0),
-        prefix: el.dataset.prefix || '',
-        suffix: el.dataset.suffix || '',
-      }));
+  // Dynamic re-triggering count-up for Hero, Research Explorer, and Projects numbers
+  const parseNumericToken = (raw) => {
+    const text = String(raw || '').trim();
+    const match = text.match(/^([^0-9.-]*)(-?\d+(?:\.\d+)?)(.*)$/);
+    if (!match) return null;
+    const [, prefix, numStr, suffix] = match;
+    const decimals = (numStr.split('.')[1] || '').length;
+    return { end: Number(numStr), decimals, prefix, suffix, raw: text };
+  };
 
-      const tick = (now) => {
-        const progress = Math.min((now - start) / duration, 1);
-        const eased = 1 - Math.pow(1 - progress, 3);
-        targets.forEach(({ el, end, decimals, prefix, suffix }) => {
-          const val = (end * eased).toFixed(decimals);
-          el.textContent = `${prefix}${val}${suffix}`;
+  const animateTokenList = (items, duration = 1200) => {
+    const parsed = items
+      .map((item) => {
+        const el = item.el || item;
+        const spec = item.spec || parseNumericToken(el.dataset.originalText || el.textContent);
+        if (!spec || !Number.isFinite(spec.end)) return null;
+        if (!el.dataset.originalText) el.dataset.originalText = spec.raw;
+        return { el, ...spec };
+      })
+      .filter(Boolean);
+
+    if (!parsed.length) return;
+    const start = performance.now();
+
+    const tick = (now) => {
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      parsed.forEach(({ el, end, decimals, prefix, suffix }) => {
+        const val = (end * eased).toFixed(decimals);
+        el.textContent = `${prefix}${val}${suffix}`;
+      });
+      if (progress < 1) {
+        requestAnimationFrame(tick);
+      } else {
+        parsed.forEach(({ el, end, decimals, prefix, suffix }) => {
+          el.textContent = `${prefix}${end.toFixed(decimals)}${suffix}`;
         });
-        if (progress < 1) requestAnimationFrame(tick);
-        else {
-          targets.forEach(({ el, end, decimals, prefix, suffix }) => {
-            el.textContent = `${prefix}${end.toFixed(decimals)}${suffix}`;
-          });
-        }
-      };
-      requestAnimationFrame(tick);
+      }
     };
+    requestAnimationFrame(tick);
+  };
 
-    if ('IntersectionObserver' in window) {
-      let ran = false;
-      const observer = new IntersectionObserver((entries) => {
-        if (!ran && entries.some((entry) => entry.isIntersecting)) {
-          ran = true;
-          observer.disconnect();
-          animateCounts();
-        }
-      }, { threshold: 0.2 });
-      const projectsSection = document.getElementById('projects');
-      if (projectsSection) observer.observe(projectsSection);
-    } else {
-      animateCounts();
-    }
-  }
+  const observeReplayingCounters = (containerSelector, getElements, duration = 1200) => {
+    const container = document.querySelector(containerSelector);
+    if (!container || !('IntersectionObserver' in window)) return;
+    let isActive = false;
+    const obs = new IntersectionObserver((entries) => {
+      const visible = entries.some((e) => e.isIntersecting);
+      if (visible && !isActive) {
+        isActive = true;
+        const els = getElements(container);
+        els.forEach((el) => {
+          if (el.dataset.originalText && containerSelector === '#research-explorer') {
+            // Allow Research Explorer paper switches to refresh originalText
+            const current = el.textContent.trim();
+            if (current && !current.startsWith('0')) el.dataset.originalText = current;
+          }
+        });
+        animateTokenList(els, duration);
+      } else if (!visible) {
+        isActive = false;
+      }
+    }, { threshold: 0.2 });
+    obs.observe(container);
+  };
+
+  observeReplayingCounters('.hero-highlights', (c) => Array.from(c.querySelectorAll('.stat-circle strong')), 1000);
+  observeReplayingCounters('#research-explorer', (c) => Array.from(c.querySelectorAll('#rx-metric, #rx-metric2')), 1100);
+  observeReplayingCounters('#projects', (c) => Array.from(c.querySelectorAll('.pj-count')).map((el) => ({
+    el,
+    spec: {
+      end: Number(el.dataset.count),
+      decimals: Number(el.dataset.decimals || 0),
+      prefix: el.dataset.prefix || '',
+      suffix: el.dataset.suffix || '',
+      raw: el.textContent,
+    },
+  })), 1400);
 })();

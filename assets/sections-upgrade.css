@@ -1119,3 +1119,160 @@
 .rp-photo-context {
   display: none;
 }
+
+/* ==========================================================================
+   7. UNIFIED FULL-WIDTH SECTION HEADERS, FALL 2027 HIGHLIGHT,
+      CONTACT POLISH & DARK/LIGHT COLOR GRADING
+   ========================================================================== */
+:root {
+  --bg: #070c18;
+  --surface: #0d1628;
+  --panel: #13213a;
+  --panel-alt: #0a1222;
+  --line: #1e3150;
+  --line-strong: #2f4b78;
+  --shadow: 0 16px 40px rgba(2, 6, 16, 0.5);
+}
+
+:root[data-theme="light"] {
+  --bg: #f6f9fc;
+  --surface: #ffffff;
+  --panel: #eaf1f8;
+  --panel-alt: #f0f5fb;
+  --header-bg: rgba(246, 249, 252, 0.88);
+  --text: #0f172a;
+  --muted: #475569;
+  --accent: #0369a1;
+  --accent-strong: #0284c7;
+  --accent-ink: #ffffff;
+  --warm: #b45309;
+  --warm-bg: rgba(180, 83, 9, 0.08);
+  --warm-line: rgba(180, 83, 9, 0.35);
+  --line: #d4e0ee;
+  --line-strong: #9fb8d4;
+  --grid-line: rgba(3, 105, 161, 0.055);
+  --shadow: 0 10px 28px rgba(15, 23, 42, 0.07);
+}
+
+/* Make every section match 01 Research's full-width top-header layout */
+.section .section-grid {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+.section .section-heading {
+  position: static;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.section .section-heading .section-number {
+  margin: 0;
+}
+
+.section .section-heading h2 {
+  margin: 0;
+}
+
+.section .section-heading .section-intro {
+  margin: 0 0 0 auto;
+  max-width: 60ch;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+.section .section-heading .background-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0 0 0 auto;
+  padding: 0;
+  border: 0;
+  list-style: none;
+}
+
+.section .section-heading .background-index a {
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-size: 0.8rem;
+  text-decoration: none;
+  color: var(--muted);
+}
+
+.section .section-heading .background-index a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Highlight Fall 2027 admissions badge */
+.hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.42rem 0.95rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 13%, var(--surface));
+  border: 1px solid var(--accent);
+  color: var(--text);
+  font-weight: 600;
+  box-shadow: 0 0 22px color-mix(in srgb, var(--accent) 20%, transparent);
+}
+
+/* Attractive Contact panel */
+.contact .contact-panel {
+  position: relative;
+  padding: clamp(1.75rem, 4vw, 2.75rem);
+  border-radius: 16px;
+  background: linear-gradient(145deg, var(--surface) 0%, var(--panel-alt) 100%);
+  border: 1px solid var(--line-strong);
+  border-top: 3px solid var(--accent);
+  box-shadow: var(--shadow);
+}
+
+.contact .contact-intro {
+  max-width: 66ch;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.contact .contact-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.9rem;
+  margin-top: 1.5rem;
+}
+
+.contact .contact-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 1rem 1.15rem;
+  border-radius: 10px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact .contact-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+  box-shadow: 0 10px 24px color-mix(in srgb, var(--accent) 14%, transparent);
+}
+
+.contact .contact-card.contact-primary {
+  background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+  border-color: var(--accent);
+}
+
+@media (max-width: 760px) {
+  .section .section-heading .section-intro,
+  .section .section-heading .background-index {
+    margin-left: 0;
+  }
+}
