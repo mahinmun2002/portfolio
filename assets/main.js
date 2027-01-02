@@ -443,6 +443,24 @@
     }
   }
 
+  // Scroll-triggered blueprint section animations
+  const inviewSections = Array.from(document.querySelectorAll('.rp-pipeline, .pj-section, .xp-section, .sk-section'));
+  if (inviewSections.length) {
+    if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+      inviewSections.forEach((sec) => sec.classList.add('is-inview'));
+    } else {
+      const secObserver = new IntersectionObserver((entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-inview');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      inviewSections.forEach((sec) => secObserver.observe(sec));
+    }
+  }
+
   // Project stat count-up (runs once over 2s, respects prefers-reduced-motion)
   const countEls = Array.from(document.querySelectorAll('.pj-count[data-count]'));
   if (countEls.length && !prefersReducedMotion) {
