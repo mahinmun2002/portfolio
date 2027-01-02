@@ -177,11 +177,6 @@
         "src": "assets/research-figures/paper-2-02-fin-geometry.png"
       },
       {
-        "label": "ML workflow",
-        "caption": "Fig. 7 — CFD–ML workflow; the figure shows a 70:30 split, whereas Section 3.3 reports 80:20",
-        "src": "assets/research-figures/paper-2-03-ml-workflow.png"
-      },
-      {
         "label": "Liquid fraction",
         "caption": "Fig. 8 — Charging and discharging liquid fraction and streamlines",
         "src": "assets/research-figures/paper-2-04-liquid-fraction.png"
@@ -303,11 +298,6 @@
         "label": "Inlet waveform",
         "caption": "Fig. 3 — Prescribed pulsatile inlet velocity over one cardiac cycle, reproduced from Ref. [5] of the paper",
         "src": "assets/research-figures/paper-3-03-inlet-waveform.png"
-      },
-      {
-        "label": "ML workflow",
-        "caption": "Fig. 7 — CFD–ML workflow for hemodynamic prediction",
-        "src": "assets/research-figures/paper-3-04-ml-workflow.png"
       },
       {
         "label": "Pressure fields",
