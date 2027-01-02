@@ -1561,7 +1561,7 @@ body:has(.lightbox[open]) { overflow: hidden; }
 body { font-size: 16px; line-height: 1.65; background-size: 40px 40px; transition: background-color 180ms ease,color 180ms ease; }
 ::selection { background: var(--accent); color: var(--accent-ink); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-.shell { width: min(1040px, calc(100% - 64px)); }
+.shell { width: min(1360px, calc(100% - 48px)); }
 h1,h2,h3,h4 { font-family: var(--sans); font-weight: 650; letter-spacing: -.032em; }
 p { max-width: var(--measure); }
 a { transition: color 160ms ease,background-color 160ms ease,border-color 160ms ease; }
