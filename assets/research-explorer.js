@@ -62,7 +62,7 @@
       {
         "label": "Temperature",
         "caption": "Fig. 18 — Liquid fraction, temperature contours and average temperature profiles",
-        "src": "assets/research-figures/paper-1-05-temperature.png"
+        "src": "assets/research-figures/paper-1-05-temperature.jpg"
       },
       {
         "label": "Rayleigh number",
@@ -72,12 +72,12 @@
       {
         "label": "Melting time",
         "caption": "Fig. 23 — Total melting time and enhancement ratio",
-        "src": "assets/research-figures/paper-1-07-melting-time.png"
+        "src": "assets/research-figures/paper-1-07-melting-time.jpg"
       },
       {
         "label": "Energy storage",
         "caption": "Fig. 24 — Stored energy and storage rate per unit mass",
-        "src": "assets/research-figures/paper-1-08-energy-storage.png"
+        "src": "assets/research-figures/paper-1-08-energy-storage.jpg"
       },
       {
         "label": "Benchmark",
@@ -181,11 +181,6 @@
         "label": "Fin geometry",
         "caption": "Fig. 2 — Seven investigated four-sided fin configurations",
         "src": "assets/research-figures/paper-2-02-fin-geometry.png"
-      },
-      {
-        "label": "ML workflow",
-        "caption": "Fig. 7 — CFD–ML workflow; the figure shows a 70:30 split, whereas Section 3.3 reports 80:20",
-        "src": "assets/research-figures/paper-2-03-ml-workflow.png"
       },
       {
         "label": "Liquid fraction",
@@ -309,11 +304,6 @@
         "label": "Inlet waveform",
         "caption": "Fig. 3 — Prescribed pulsatile inlet velocity over one cardiac cycle, reproduced from Ref. [5] of the paper",
         "src": "assets/research-figures/paper-3-03-inlet-waveform.png"
-      },
-      {
-        "label": "ML workflow",
-        "caption": "Fig. 7 — CFD–ML workflow for hemodynamic prediction",
-        "src": "assets/research-figures/paper-3-04-ml-workflow.png"
       },
       {
         "label": "Pressure fields",
