@@ -859,10 +859,10 @@
 
 .act-card {
   display: grid;
-  grid-template-columns: minmax(0, 0.4fr) minmax(0, 0.6fr);
+  grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
   gap: 1.5rem;
   align-items: center;
-  padding: 1.35rem;
+  padding: 1.25rem 1.35rem;
 }
 
 .act-media-group {
