@@ -1039,3 +1039,83 @@
     transform: none !important;
   }
 }
+
+/* ==========================================================================
+   6. RESEARCH STATEMENT (.rs-*) & PIPELINE FIGURES (.rp-figure)
+   ========================================================================== */
+.rs-statement {
+  margin-bottom: 2rem;
+  padding: 1.35rem 1.5rem;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  box-shadow: var(--shadow);
+}
+
+.rs-label {
+  margin: 0 0 0.45rem;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.rs-title {
+  margin: 0 0 0.55rem;
+  font-family: var(--display);
+  font-size: 1.18rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--text);
+}
+
+.rs-text {
+  margin: 0;
+  max-width: none;
+  font-size: 0.95rem;
+  line-height: 1.68;
+  color: var(--muted);
+}
+
+.rs-text + .rs-text {
+  margin-top: 0.65rem;
+}
+
+.rp-figure {
+  margin: 0 0 0.95rem;
+}
+
+.rp-photo {
+  display: block;
+  width: 100%;
+  height: 175px;
+  padding: 0.45rem;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: #ffffff;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.rp-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.rp-card:hover .rp-photo img {
+  transform: scale(1.03);
+}
+
+.rp-photo:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.rp-photo-context {
+  display: none;
+}

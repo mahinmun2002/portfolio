@@ -10,9 +10,9 @@
 <meta content="website" property="og:type"><meta content="Mahin Muntasim | Mechanical Engineering and CFD Research" property="og:title"><meta content="Mechanical engineering undergraduate at MIST. Three peer-reviewed publications, CFD and machine learning research, engineering projects and industrial training." property="og:description"><meta content="https://mahinmun2002.github.io/portfolio/assets/mahin-muntasim-formal.webp" property="og:image"><meta content="https://mahinmun2002.github.io/portfolio/" property="og:url"><meta content="summary_large_image" name="twitter:card"><meta content="Mahin Muntasim | Mechanical Engineering and CFD Research" name="twitter:title">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
-<link href="styles.css?v=20270102d" rel="stylesheet">
-<link href="assets/research-explorer.css?v=20270102d" rel="stylesheet">
-<link href="assets/sections-upgrade.css?v=20270102d" rel="stylesheet">
+<link href="styles.css?v=20270102e" rel="stylesheet">
+<link href="assets/research-explorer.css?v=20270102e" rel="stylesheet">
+<link href="assets/sections-upgrade.css?v=20270102e" rel="stylesheet">
 <script>
 document.documentElement.classList.add('js');
 try {
@@ -49,7 +49,7 @@ try {
   <canvas class="flow-canvas" aria-hidden="true" data-flow></canvas>
   <div class="shell hero-grid">
     <div class="hero-copy">
-      <p class="hero-kicker mono"><span class="pulse" aria-hidden="true"></span>Seeking fully funded MSc / PhD positions</p>
+      <p class="hero-kicker mono"><span class="pulse" aria-hidden="true"></span>Available for Fall 2027 MSc / PhD admissions</p>
       <h1 id="top">Mahin <em>Muntasim</em></h1>
       <p class="hero-affiliation">Mechanical Engineering Undergraduate Â· MIST Â· Expected 2027</p>
       <p class="hero-description">CFD and machine learning for heat transfer, energy storage, and compact cooling systems.</p>
@@ -111,6 +111,7 @@ try {
       <p class="section-number mono">01</p>
       <h2 id="research-title">Research</h2>
       <nav class="research-index" aria-label="Research sections">
+        <a href="#research-statement">Research statement</a>
         <a href="#publications">Published papers</a>
         <a href="#under-review">Biomedical manuscript</a>
         <a href="#ongoing">Vortex generator manuscript</a>
@@ -118,6 +119,12 @@ try {
       </nav>
     </div>
     <div class="section-content">
+      <article class="rs-statement" id="research-statement" aria-labelledby="research-statement-title">
+        <p class="rs-label">Research Statement</p>
+        <h3 class="rs-title" id="research-statement-title">Thermofluid Simulation &amp; Data-Driven Modeling</h3>
+        <p class="rs-text">My research integrates high-fidelity Computational Fluid Dynamics (CFD) with machine learning surrogate models to accelerate the analysis and design of complex thermofluid systems. In thermal energy storage, I have investigated finned latent-heat phase change material (PCM) units using ANSYS Fluent and ensemble/neural surrogates to reduce melting and cycle times while predicting transient liquid fraction and energy storage performance.</p>
+        <p class="rs-text">Beyond energy storage, I apply non-Newtonian pulsatile CFD and surrogate modeling to biomedical hemodynamics—examining coronary artery stenosis, bypass graft configurations, and wall shear stress—and to convective heat transfer in supercritical CO₂ (sCO₂) microchannels and bio-inspired vortex-generator heat exchangers. Available for Fall 2027 MSc / PhD admissions, I aim to advance physics-informed and data-driven simulation methods for next-generation thermal management and energy systems.</p>
+      </article>
       <div class="paper-grid" id="publications">
         <h3 class="subheading mono">Peer-reviewed publications</h3>
 <div class="research-explorer" id="research-explorer" hidden><section class="stage" id="rx-stage" aria-label="Featured publication">
@@ -368,18 +375,23 @@ try {
 
       <article class="pj-card">
         <div class="pj-media-wrap">
-          <figure class="act-figure">
-            <a class="pj-media-box pj-media-box--single" data-zoom href="assets/activities/differential-gear.jpg" aria-label="Enlarge 3D-Printed Differential Gear Model photo">
-              <img src="assets/activities/differential-gear.jpg" alt="3D-Printed Differential Gear Model with wooden wheels" loading="lazy" decoding="async">
-            </a>
-            <figcaption class="pj-media-caption"><strong>3D-Printed Differential Gear Model</strong></figcaption>
-          </figure>
+          <button type="button" class="pj-media-box" data-open-gallery aria-label="Open photo gallery for 3D-Printed Differential Gear Model">
+            <img src="assets/activities/differential-gear.jpg" alt="3D-Printed Differential Gear Model with wooden wheels" loading="lazy" decoding="async">
+            <img src="assets/activities/differential-gear-holding.jpg" alt="Mahin Muntasim holding the 3D-Printed Differential Gear Model" loading="lazy" decoding="async">
+          </button>
+          <p class="pj-media-caption">Physical differential gear model · 3 views</p>
         </div>
         <div class="pj-body">
           <h3 class="pj-card-title" id="differential-gear-project">3D-Printed Differential Gear Model</h3>
           <p class="pj-card-desc">A differential gear model built from 3D-printed parts and wooden wheels.</p>
           <div class="pj-actions">
             <a class="pj-btn" href="https://github.com/mahinmun2002/3d-printed-differential-gear-model" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+            <button type="button" hidden class="pj-btn gallery-trigger" data-gallery aria-haspopup="dialog">View photos</button>
+            <details class="gallery-fallback"><summary>View photos</summary><div class="training-photos"><div class="training-grid">
+              <figure><a class="training-photo" href="assets/activities/differential-gear.jpg"><img src="assets/activities/differential-gear.jpg" alt="Overhead view of the 3D-Printed Differential Gear Model with wooden wheels" loading="lazy" decoding="async"></a><figcaption><strong>Differential gear assembly</strong><span class="photo-context">3D-printed bevel gears, carrier, housing, and axle shafts with wooden wheels.</span></figcaption></figure>
+              <figure><a class="training-photo" href="assets/activities/differential-gear-holding.jpg"><img src="assets/activities/differential-gear-holding.jpg" alt="Mahin Muntasim holding the assembled 3D-Printed Differential Gear Model" loading="lazy" decoding="async"></a><figcaption><strong>Assembled model</strong><span class="photo-context">Completed physical differential gear model.</span></figcaption></figure>
+              <figure><a class="training-photo" href="assets/activities/differential-gear-assembly.jpg"><img src="assets/activities/differential-gear-assembly.jpg" alt="Assembling and testing the 3D-Printed Differential Gear Model on a bench" loading="lazy" decoding="async"></a><figcaption><strong>Bench assembly</strong><span class="photo-context">Testing gear meshing and axle rotation during assembly.</span></figcaption></figure>
+            </div></div></details>
           </div>
         </div>
       </article>
@@ -410,9 +422,9 @@ try {
           <p class="xp-role">Industrial Attachment Trainee</p>
           <p class="xp-summary">An 11-day attachment connecting machining, precision inspection and industrial automation on the shop floor.</p>
           <ul class="xp-bullets">
-            <li>Observed conventional turning, CNC milling and wire-cut EDM</li>
-            <li>Studied dimensional inspection with a coordinate measuring machine</li>
-            <li>Followed PLC control from input signals to pneumatic actuators</li>
+            <li><strong>Machining &amp; EDM:</strong> Observed conventional lathe turning, vertical CNC milling (Haas VF-4, G00/G01 programming), and wire-cut EDM die/punch profiling.</li>
+            <li><strong>Metrology &amp; inspection:</strong> Studied precision dimensional inspection on a Mitutoyo bridge-type Coordinate Measuring Machine (CMM).</li>
+            <li><strong>Automation &amp; planning:</strong> Followed PLC signal flow from input sensors through ladder logic to pneumatic actuators, alongside job-feasibility and time estimation.</li>
           </ul>
           <a class="xp-cert-btn" href="assets/certificates/bitac.pdf" target="_blank" rel="noopener noreferrer">Certificate (PDF) â†—</a>
         </div>
@@ -449,9 +461,9 @@ try {
           <p class="xp-role">Mechanical Engineering Intern</p>
           <p class="xp-summary">A factory internship following transformers from coil winding through assembly, inspection and testing.</p>
           <ul class="xp-bullets">
-            <li>Followed coil winding and core-and-coil assembly</li>
-            <li>Explored power, distribution, instrument and cast-resin transformers</li>
-            <li>Studied switchgear, isolators and circuit breakers in protection</li>
+            <li><strong>Transformer manufacturing:</strong> Followed the production workflow from cylindrical coil winding to active-part core-and-coil assembly.</li>
+            <li><strong>Equipment &amp; testing:</strong> Gained hands-on exposure to power, distribution, instrument, and cast-resin transformers through shop-floor inspection and testing.</li>
+            <li><strong>Protection systems:</strong> Studied the roles of switchgear, maintenance isolators, and fault-interrupting circuit breakers.</li>
           </ul>
           <a class="xp-cert-btn" href="assets/certificates/energypac.pdf" target="_blank" rel="noopener noreferrer">Certificate (PDF) â†—</a>
         </div>
@@ -700,22 +712,12 @@ try {
           </article>
 
           <article class="act-card">
-            <div class="act-media-group">
-              <div class="act-media-pair">
-                <figure class="act-figure">
-                  <a class="act-photo" data-zoom href="assets/activities/cricket-team.jpg" aria-label="Enlarge Victory Day 2021 cricket team photo">
-                    <img src="assets/activities/cricket-team.jpg" alt="House cricket team at BAF Shaheen College Kurmitola Victory Day 2021 tournament" loading="lazy" decoding="async">
-                  </a>
-                  <figcaption hidden class="act-caption"><strong>House cricket team</strong><span class="act-caption-context">Victory Day 2021 Inter-House Cricket Tournament at BAF Shaheen College Kurmitola.</span></figcaption>
-                </figure>
-                <figure class="act-figure">
-                  <a class="act-photo" data-zoom href="assets/activities/cricket-medal.jpg" aria-label="Enlarge Victory Day 2021 runners-up medal photo">
-                    <img src="assets/activities/cricket-medal.jpg" alt="Runners-up medal from the Victory Day 2021 Inter-House Cricket Tournament" loading="lazy" decoding="async">
-                  </a>
-                  <figcaption hidden class="act-caption"><strong>Runners-up medal</strong><span class="act-caption-context">Victory Day 2021 Inter-House Cricket Tournament medal.</span></figcaption>
-                </figure>
-              </div>
-            </div>
+            <figure class="act-figure">
+              <a class="act-photo" data-zoom href="assets/activities/cricket-medal.jpg" aria-label="Enlarge Victory Day 2021 runners-up medal photo">
+                <img src="assets/activities/cricket-medal.jpg" alt="Runners-up medal from the Victory Day 2021 Inter-House Cricket Tournament" loading="lazy" decoding="async">
+              </a>
+              <figcaption hidden class="act-caption"><strong>Runners-up medal</strong><span class="act-caption-context">Victory Day 2021 Inter-House Cricket Tournament medal.</span></figcaption>
+            </figure>
             <div class="act-body">
               <p class="act-date">2021 Â· BAF Shaheen College Kurmitola</p>
               <h4 class="act-title">Inter-House Cricket Tournament, Runners-up</h4>
@@ -791,9 +793,9 @@ try {
   <figure class="lightbox-figure"><div class="lightbox-loader" aria-hidden="true"></div><img alt=""><figcaption aria-live="polite"></figcaption></figure>
   <div class="lightbox-thumbnails" aria-label="Gallery photos"></div>
 </dialog>
-<script src="assets/industrial-experience/gallery.js?v=20270102d" defer></script>
-<script src="assets/research-explorer.js?v=20270102d" defer></script>
-<script src="assets/portfolio-highlights.js?v=20270102d" defer></script>
-<script src="assets/main.js?v=20270102d" defer></script>
+<script src="assets/industrial-experience/gallery.js?v=20270102e" defer></script>
+<script src="assets/research-explorer.js?v=20270102e" defer></script>
+<script src="assets/portfolio-highlights.js?v=20270102e" defer></script>
+<script src="assets/main.js?v=20270102e" defer></script>
 </body>
 </html>
