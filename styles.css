@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   color-scheme: dark;
   --bg: #070c18;
   --surface: #0d1526;
@@ -822,7 +822,7 @@ summary {
   line-height: 1;
 }
 .details-indicator::before { content: "+"; }
-details[open] > summary .details-indicator::before { content: "âˆ’"; }
+details[open] > summary .details-indicator::before { content: "−"; }
 
 .detail-content {
   display: grid;
@@ -1514,7 +1514,7 @@ body:has(.lightbox[open]) { overflow: hidden; }
   .js .reveal { opacity: 1; transform: none; }
 }
 /* ===========================================================
-   Engineering Blueprint Ã— CFD â€” editorial design layer
+   Engineering Blueprint × CFD — editorial design layer
    Existing semantic structure, assets and interaction hooks retained.
    =========================================================== */
 :root {
