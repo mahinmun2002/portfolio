@@ -152,7 +152,7 @@
 .research-explorer .stage{grid-template-columns:minmax(0,1.03fr) minmax(0,1fr);gap:26px;padding:27px 0 20px}
 .research-explorer .stage>div,.research-explorer .detail-layout>div{min-width:0}
 .research-explorer .figure-frame{aspect-ratio:1.6;display:flex;align-items:center;justify-content:center;container-type:normal}
-.research-explorer .region{position:static;display:flex;width:100%;height:100%;aspect-ratio:auto;align-items:center;justify-content:center;background:#fff}
+.research-explorer .region{position:static;display:flex;width:100%;height:100%;aspect-ratio:auto;align-items:center;justify-content:center;background:transparent}
 .research-explorer .region img{position:static!important;width:100%!important;height:100%!important;max-height:100%!important;object-fit:contain!important}
 .research-explorer .gallery-thumb{display:flex;align-items:center;justify-content:center;container-type:normal}
 .research-explorer .gallery-thumb img{width:100%;height:100%;object-fit:contain}

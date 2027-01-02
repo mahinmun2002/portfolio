@@ -56,7 +56,7 @@
       {
         "label": "Temperature",
         "caption": "Fig. 18 — Liquid fraction, temperature contours and average temperature profiles",
-        "src": "assets/research-figures/paper-1-05-temperature.png"
+        "src": "assets/research-figures/paper-1-05-temperature.jpg"
       },
       {
         "label": "Rayleigh number",
@@ -66,12 +66,12 @@
       {
         "label": "Melting time",
         "caption": "Fig. 23 — Total melting time and enhancement ratio",
-        "src": "assets/research-figures/paper-1-07-melting-time.png"
+        "src": "assets/research-figures/paper-1-07-melting-time.jpg"
       },
       {
         "label": "Energy storage",
         "caption": "Fig. 24 — Stored energy and storage rate per unit mass",
-        "src": "assets/research-figures/paper-1-08-energy-storage.png"
+        "src": "assets/research-figures/paper-1-08-energy-storage.jpg"
       },
       {
         "label": "Benchmark",
